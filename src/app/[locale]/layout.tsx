@@ -73,6 +73,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 import { AccessibilityProvider } from '@/contexts/AccessibilityContext';
 import { AnalyticsProvider } from '@/components/layout/AnalyticsProvider';
+import { HypothesisProvider } from '@/components/layout/HypothesisProvider';
 import { ConditionalWrapper } from '@/components/layout/ConditionalWrapper';
 
 import { sanityFetch } from '@/sanity/lib/client';
@@ -140,8 +141,9 @@ export default async function RootLayout({
     <html lang={locale} dir={isRtl ? 'rtl' : 'ltr'} className={fontClasses} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body className="antialiased min-h-screen flex flex-col" suppressHydrationWarning>
         <NextIntlClientProvider messages={messages} locale={locale}>
-          <AnalyticsProvider>
-            <AccessibilityProvider>
+          <HypothesisProvider>
+            <AnalyticsProvider>
+              <AccessibilityProvider>
               <GridInspector />
               <ExitIntentPopup 
                 settings={settings?.newsletterPopup} 
@@ -156,6 +158,7 @@ export default async function RootLayout({
               </ConditionalWrapper>
             </AccessibilityProvider>
           </AnalyticsProvider>
+          </HypothesisProvider>
         </NextIntlClientProvider>
 
       </body>
