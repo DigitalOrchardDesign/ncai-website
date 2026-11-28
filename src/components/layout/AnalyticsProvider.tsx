@@ -3,7 +3,7 @@
 import { useEffect } from 'react'
 import { usePathname } from '@/i18n'
 import Script from 'next/script'
-import { GA_TRACKING_ID, pageview } from '@/lib/analytics'
+import { UMAMI_WEBSITE_ID, pageview } from '@/lib/analytics'
 
 export function AnalyticsProvider({ children }: { children: React.ReactNode }) {
     const pathname = usePathname()
@@ -14,31 +14,16 @@ export function AnalyticsProvider({ children }: { children: React.ReactNode }) {
         }
     }, [pathname])
 
-    if (!GA_TRACKING_ID) {
-        return <>{children}</>
-    }
-
     return (
         <>
-            {/* Global Site Tag (gtag.js) - Google Analytics */}
-            <Script
-                strategy="afterInteractive"
-                src={`https://www.googletagmanager.com/gtag/js?id=${GA_TRACKING_ID}`}
-            />
-            <Script
-                id="gtag-init"
-                strategy="afterInteractive"
-                dangerouslySetInnerHTML={{
-                    __html: `
-                        window.dataLayer = window.dataLayer || [];
-                        function gtag(){dataLayer.push(arguments);}
-                        gtag('js', new Date());
-                        gtag('config', '${GA_TRACKING_ID}', {
-                            page_path: window.location.pathname,
-                        });
-                    `,
-                }}
-            />
+            {process.env.NODE_ENV === 'production' && UMAMI_WEBSITE_ID && (
+                /* Umami analytics — cookieless, no GDPR consent banner required. Production only. */
+                <Script
+                    src="https://cloud.umami.is/script.js"
+                    data-website-id={UMAMI_WEBSITE_ID}
+                    strategy="afterInteractive"
+                />
+            )}
             {children}
         </>
     )
