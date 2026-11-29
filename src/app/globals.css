@@ -112,16 +112,18 @@
   --container-reading: 40rem;
   --container-reading-wide: 64rem;
 
-  /* Font Weights — Inter hierarchy collapsed to 3 tiers (Light 300 / Regular 400 / Bold 700).
+  /* Font Weights — 4 tiers: Light 300 / Regular 400 / Medium 500 / Bold 700.
      All Tailwind weight utilities remap into these so the client hierarchy stays consistent
      app-wide. (Tailwind v4 ignores tailwind.config.js here — no @config link — so remap must
-     live in @theme.) */
+     live in @theme.) Light is display-only (text-4xl+). Medium is for subheadings and UI labels.
+     Regular is the default body weight. Bold is reserved for page titles, section headings,
+     and emphasized terms — not for paragraphs or labels. */
   --font-weight-thin: 300;
   --font-weight-extralight: 300;
   --font-weight-light: 300;
   --font-weight-normal: 400;
-  --font-weight-medium: 400;
-  --font-weight-semibold: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 500;
   --font-weight-bold: 700;
   --font-weight-extrabold: 700;
   --font-weight-black: 700;
@@ -193,7 +195,7 @@ body {
   background-color: var(--color-background);
   color: var(--color-foreground);
   font-family: var(--font-sans);
-  font-weight: 300;
+  font-weight: 400;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -219,6 +221,14 @@ button:disabled,
 input:disabled,
 label[aria-disabled="true"] {
   cursor: not-allowed;
+}
+
+/* Tabular figures: dates, years, and numbers align in columns.
+   Prevents visual jitter when numbers change (e.g., countdowns, lists). */
+time,
+[data-tabular],
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
 
 /* Institutional Tone - Smooth Scroll & Selection */

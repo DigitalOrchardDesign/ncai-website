@@ -66,7 +66,7 @@ export function DesignTokens() {
             <section className="space-y-12">
                 <header className="border-b border-deep-umber/10 pb-4">
                     <h3 className="text-xs font-bold text-charcoal capitalize tracking-widest mb-2">Typography Scale</h3>
-                    <p className="text-xs text-deep-umber/80 italic">NCAI uses Helvetica Neue for architectural clarity and institutional precision.</p>
+                    <p className="text-xs text-deep-umber/80 italic">NCAI uses Geist Sans (with Geist Mono for metadata and captions) for architectural clarity and institutional precision. See DESIGN_PRINCIPLES.md for the full type system.</p>
                 </header>
 
                 <div className="grid lg:grid-cols-2 gap-16">
@@ -117,7 +117,7 @@ export function DesignTokens() {
                             <div className="grid grid-cols-2 gap-8">
                                 <div className="space-y-2">
                                     <span className="text-[9px] font-mono text-deep-umber/80 capitalize">Sans (Primary)</span>
-                                    <p className="text-xl font-bold text-charcoal">Helvetica Neue</p>
+                                    <p className="text-xl font-medium text-charcoal">Geist Sans</p>
                                 </div>
                                 <div className="space-y-2">
                                     <span className="text-[9px] font-mono text-deep-umber/80 capitalize">Mono (System)</span>

@@ -6,18 +6,11 @@ module.exports = {
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/**/*.{js,ts,jsx,tsx,mdx}",
   ],
+  // NOTE: Tailwind v4 ignores this file (no @config link in globals.css).
+  // Font weight remapping lives in src/app/globals.css @theme block.
+  // This file is kept for content path configuration only.
   theme: {
-    extend: {
-      fontWeight: {
-        light: '300',
-        normal: '400',
-        medium: '400',
-        semibold: '400',
-        bold: '700',
-        extrabold: '700',
-        black: '700',
-      },
-    },
+    extend: {},
   },
   plugins: [],
 }

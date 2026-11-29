@@ -4,6 +4,6 @@ NCAI's UI follows Swiss / International Typographic Style: an 8px base unit, a 1
 
 The site already had the aesthetic (Geist, sharp edges, restrained palette) but no written rule behind it, so layout drifted: sections picked their own max-width and padding, producing UI misalignments. Writing the grid down gives a fixable standard, "alignment points per view", instead of case-by-case taste.
 
-NCAI deviates from the source skill in two places: it keeps Light alongside Regular and Bold (display use only), and it permits editorial motion where it shows causation or is a deliberate moment.
+NCAI deviates from the source skill in two places: it keeps Light alongside Regular, Medium and Bold (Light for display only; Medium added for subheadings and UI labels), and it permits editorial motion where it shows causation or is a deliberate moment.
 
 Considered Options: leave principles implicit in `globals.css` (misalignment keeps recurring, nothing to review against); adopt the third-party skill as a runtime dependency (adds an unvetted install and imposes its two-weight rule on a trilingual-script site).

@@ -62,10 +62,11 @@ One strong lever per level (size, weight, or position). One primary action per v
 ## Typography
 
 - **One family: Geist** (`geist` package), plus Noto for Arabic / Devanagari / Ethiopic. Variety is decoration.
-- **NCAI weights: Light / Regular / Bold**, enforced in `@theme`. (Source recommends Regular + Bold only; NCAI keeps Light for display. Do not use Light below body size or for small text; it hurts legibility, especially in non-Latin scripts.)
+- **NCAI weights: Light / Regular / Medium / Bold**, enforced in `@theme`. (Source recommends Regular + Bold only; NCAI keeps Light for display and added Medium for subheadings and UI labels. Do not use Light below body size or for small text; it hurts legibility, especially in non-Latin scripts. Medium is for subheadings, card titles, and UI labels — not for body text or paragraphs.)
 - 4-5 sizes per view, following a ratio. If 12, 13, 14, 15, 16px all appear in one view, there is no system.
 - Body: line-height 1.5, measure 45-75 characters (`max-width: 65ch`). Headings: line-height 1.2, `max-width: 25ch`. Check Amharic, Arabic and Hindi measure separately.
-- Weight is scarce. Do not bold paragraphs; bold specific terms.
+- Weight is scarce. Do not bold paragraphs; bold specific terms. Use `font-medium` (500) for subheadings and UI labels, `font-bold` (700) for page titles and section headings only.
+- **Uppercase**: Reserve for section kickers and metadata labels only (e.g., "CRITICISM", "NEWS", "PREVIEWS" as in Artforum). Never uppercase headings, titles, or body text. Uppercase reduces readability, especially in non-Latin scripts (Arabic, Hindi, Amharic, Somali). Use `tracking-widest` (0.12em) with uppercase; `tracking-tight` or `tracking-normal` for mixed case.
 - Tabular figures (`font-variant-numeric: tabular-nums`) for dates, years, numbers.
 - Headings signal structure, not importance. Never skip heading levels.
 
