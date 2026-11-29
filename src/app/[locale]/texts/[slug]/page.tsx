@@ -198,7 +198,7 @@ export default async function TextPage({ params }: { params: Params }) {
                     <div className="border-t border-charcoal/15">
                         {relatedExhibitions.length > 0 && (
                             <section aria-labelledby="related-exhibitions" className="pt-16">
-                                <h2 id="related-exhibitions" className="mb-8 text-2xl md:text-3xl font-light tracking-tight text-charcoal">
+                                <h2 id="related-exhibitions" className="mb-6 text-xl font-medium tracking-tight text-charcoal">
                                     {t('relatedExhibitions')}
                                 </h2>
                                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -211,7 +211,7 @@ export default async function TextPage({ params }: { params: Params }) {
 
                         {relatedTexts.length > 0 && (
                             <section aria-labelledby="related-texts" className="pt-16">
-                                <h2 id="related-texts" className="mb-8 text-2xl md:text-3xl font-light tracking-tight text-charcoal">
+                                <h2 id="related-texts" className="mb-6 text-xl font-medium tracking-tight text-charcoal">
                                     {t('relatedTexts')}
                                 </h2>
                                 <ul className="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-12">

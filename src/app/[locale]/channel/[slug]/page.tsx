@@ -171,7 +171,7 @@ export default async function ChannelPostPage({ params }: { params: Promise<{ lo
                 ) : null}
             </div>
 
-            <div className="prose prose-lg max-w-3xl text-charcoal">
+            <div className="prose prose-xl max-w-3xl text-charcoal">
                 {post.body && <PortableTextComponent value={post.body} locale={locale} />}
             </div>
 

@@ -90,40 +90,12 @@ export default async function EventPage({ params }: Props) {
             </Link>
 
             <div>
-                <header className="mb-16 border-b border-charcoal/10 pb-12">
-                    <div className="flex flex-wrap items-center gap-4 text-xs font-mono capitalize tracking-widest text-umber mb-6">
-                        <span className="px-2 py-1 bg-umber/10">{event.eventType}</span>
-                        {isPast && <span className="px-2 py-1 bg-stone-200 text-stone-500">Archived</span>}
-                    </div>
-
-                    <h1 className="detail-title text-charcoal mb-8">
-                        {title}
-                    </h1>
-
-                    <div className="flex flex-col md:flex-row gap-8 md:gap-16 text-lg text-charcoal/80">
-                        <div className="flex items-start gap-4">
-                            <span className="font-mono text-xs capitalize tracking-widest text-umber mt-2 w-16">When</span>
-                            <div>
-                                <p className="font-medium">{formattedDate}</p>
-                                <p className="text-charcoal/70">{formattedTime} {endDate && `- ${endDate.toLocaleTimeString(locale, { hour: '2-digit', minute: '2-digit' })}`}</p>
-                            </div>
-                        </div>
-                        {event.location && (
-                            <div className="flex items-start gap-4">
-                                <span className="font-mono text-xs capitalize tracking-widest text-umber mt-2 w-16">Where</span>
-                                <p className="font-medium max-w-xs">{event.location}</p>
-                            </div>
-                        )}
-                    </div>
-                </header>
-
-                <div className="grid lg:grid-cols-[1.5fr_1fr] gap-16 lg:gap-24">
-                    {/* Main Content */}
-                    <article className="space-y-12">
+                <header className="mb-16">
+                    <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
                         {event.mainImage && (
-                            <div className="relative aspect-[4/3] w-full bg-stone-200 overflow-hidden">
+                            <div className="relative w-full lg:w-1/2 aspect-[3/2] bg-stone-200 overflow-hidden">
                                 <Image
-                                    src={urlFor(event.mainImage).width(1200).height(900).url()}
+                                    src={urlFor(event.mainImage).width(1200).height(800).url()}
                                     alt={event.mainImage.alt || title || 'Event Image'}
                                     fill
                                     className="object-cover"
@@ -133,8 +105,28 @@ export default async function EventPage({ params }: Props) {
                                 />
                             </div>
                         )}
+                        <div className="flex-1 space-y-6">
+                            <div className="flex flex-wrap items-center gap-2 text-xs font-normal capitalize tracking-widest text-umber">
+                                <span className="px-2 py-1 bg-umber/10">{event.eventType}</span>
+                                {isPast && <span className="px-2 py-1 bg-stone-200 text-stone-500">Archived</span>}
+                            </div>
 
-                        <PortableTextComponent value={description} />
+                            <h1 className="detail-title text-charcoal">
+                                {title}
+                            </h1>
+
+                            <div className="space-y-1 text-xs font-normal text-charcoal/70 leading-none">
+                                <p>{formattedDate} · {formattedTime}{endDate && ` – ${endDate.toLocaleTimeString(locale, { hour: '2-digit', minute: '2-digit' })}`}</p>
+                                {event.location && <p>{event.location}</p>}
+                            </div>
+                        </div>
+                    </div>
+                </header>
+
+                <div className="grid lg:grid-cols-[1.5fr_1fr] gap-16 lg:gap-24">
+                    {/* Main Content */}
+                    <article className="space-y-12">
+                        <PortableTextComponent value={description} size="xl" />
                     </article>
 
                     {/* Sidebar */}
@@ -218,7 +210,7 @@ export default async function EventPage({ params }: Props) {
                                                         />
                                                     </div>
                                                 )}
-                                                <h4 className="font-bold group-hover:text-umber transition-colors">
+                                                <h4 className="text-xl font-medium group-hover:text-umber transition-colors">
                                                     {exTitle}
                                                 </h4>
                                             </Link>
