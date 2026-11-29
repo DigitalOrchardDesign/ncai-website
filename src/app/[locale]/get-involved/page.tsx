@@ -124,12 +124,12 @@ export default async function GetInvolvedPage({ params }: { params: Promise<{ lo
                                                 className={`relative w-full p-8 border ${isFeatured ? 'bg-charcoal text-ivory border-charcoal' : 'bg-white border-charcoal/5'} flex flex-col h-full group hover:shadow-2xl transition-all duration-500`}
                                             >
                                                 {isFeatured && (
-                                                    <span className="absolute -top-3 left-8 bg-ochre text-charcoal text-xs capitalize font-bold tracking-widest px-4 py-1 z-20">
+                                                    <span className="absolute -top-3 left-8 bg-ochre text-charcoal text-xs capitalize font-medium tracking-widest px-4 py-1 z-20">
                                                         Recommended
                                                     </span>
                                                 )}
                                                 <div className="mb-8">
-                                                    <h4 className="text-2xl font-bold capitalize tracking-tight mb-2">{name}</h4>
+                                                    <h4 className="text-2xl font-medium capitalize tracking-tight mb-2">{name}</h4>
                                                     <p className={`text-3xl font-light ${isFeatured ? 'text-ochre' : 'text-umber/80'}`}>{price}</p>
                                                 </div>
 
@@ -150,7 +150,7 @@ export default async function GetInvolvedPage({ params }: { params: Promise<{ lo
 
                                                 <Link
                                                     href={tier.ctaUrl || '#'}
-                                                    className={`w-full py-4 text-center text-xs font-bold capitalize tracking-widest transition-all border ${isFeatured
+                                                    className={`w-full py-4 text-center text-xs font-medium capitalize tracking-widest transition-all border ${isFeatured
                                                         ? 'bg-ivory text-charcoal border-ivory hover:bg-ochre hover:text-ivory hover:border-ochre'
                                                         : 'bg-charcoal text-ivory border-charcoal hover:bg-white hover:text-charcoal'
                                                         }`}
@@ -215,7 +215,7 @@ export default async function GetInvolvedPage({ params }: { params: Promise<{ lo
                                                     />
                                                     {section.image.caption && (
                                                         <div className="absolute bottom-4 left-4 right-4 z-20">
-                                                            <p className="text-xs text-ivory font-bold capitalize tracking-widest bg-charcoal/60 backdrop-blur-sm px-4 py-1 inline-block">
+                                                            <p className="text-xs text-ivory font-medium capitalize tracking-widest bg-charcoal/60 backdrop-blur-sm px-4 py-1 inline-block">
                                                                 {getLocalizedValue(section.image.caption, locale)}
                                                             </p>
                                                         </div>

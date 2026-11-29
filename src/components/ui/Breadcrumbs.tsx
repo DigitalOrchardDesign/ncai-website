@@ -22,7 +22,7 @@ export function Breadcrumbs({ items, className }: BreadcrumbsProps) {
 
     return (
         <nav aria-label="Breadcrumb" className={cn('w-full', className)}>
-            <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-bold uppercase tracking-widest">
+            <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium uppercase tracking-widest">
                 {valid.map((item, i) => {
                     const isLast = i === valid.length - 1
                     return (

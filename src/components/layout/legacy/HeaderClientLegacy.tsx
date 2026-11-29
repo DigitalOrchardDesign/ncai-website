@@ -331,7 +331,7 @@ export function HeaderClientLegacy({ locale, openingStatus, navLinks = [], utili
                                     <Logo className="h-10 md:h-12 w-auto me-4" />
                                     <span>{t('title')}</span>
                                 </div>
-                                <div ref={runwaySmRef} className="absolute hidden md:flex items-center opacity-0 pointer-events-none whitespace-nowrap text-xl font-bold tracking-tight">
+                                <div ref={runwaySmRef} className="absolute hidden md:flex items-center opacity-0 pointer-events-none whitespace-nowrap text-xl font-medium tracking-tight">
                                     <Logo className="h-10 md:h-12 w-auto me-4" />
                                     <span>{t('title')}</span>
                                 </div>
@@ -393,7 +393,7 @@ export function HeaderClientLegacy({ locale, openingStatus, navLinks = [], utili
                                             key={`${link.href}-${idx}`}
                                             href={link.href}
                                             className={cn(
-                                                "text-lg md:text-xl font-bold transition-all duration-200 tracking-tight relative py-2 group",
+                                                "text-lg md:text-xl font-medium transition-all duration-200 tracking-tight relative py-2 group",
                                                 isDark ? "text-white hover:opacity-70" : "text-umber hover:opacity-70"
                                             )}
                                             onMouseEnter={() => handleMouseEnter(idx)}

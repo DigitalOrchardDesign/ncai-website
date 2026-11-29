@@ -100,7 +100,7 @@ export function CollectionTeaser({ data, locale }: CollectionTeaserProps) {
             
             <Link 
               href="/collection" 
-              className="group flex items-center gap-4 text-xs font-bold uppercase tracking-widest text-white mt-4"
+              className="group flex items-center gap-4 text-xs font-medium uppercase tracking-widest text-white mt-4"
             >
               <span className="border-b border-white/20 group-hover:border-white transition-colors pb-1">
                 {data.viewFullCollectionLabel || 'EXPLORE COLLECTION'}

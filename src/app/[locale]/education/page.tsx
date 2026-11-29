@@ -95,22 +95,22 @@ export default async function EducationPage({ params }: Props) {
             <nav className="sticky top-[var(--header-height)] z-30 bg-charcoal text-white border-b border-white/10 backdrop-blur-md">
                 <div className="page-container">
                     <ul className="flex items-center space-x-8 py-4 overflow-x-auto whitespace-nowrap scrollbar-hide">
-                        <li><a href="#overview" className="text-xs uppercase tracking-widest font-bold hover:text-stone-300 transition-colors">Overview</a></li>
+                        <li><a href="#overview" className="text-xs uppercase tracking-widest font-medium hover:text-stone-300 transition-colors">Overview</a></li>
                         {pageData?.sections?.map((section: any, idx: number) => {
                             const sectionTitle = getLocalizedValue(section.title, locale)
                             return sectionTitle ? (
                                 <li key={idx}>
-                                    <a href={`#section-${idx}`} className="text-xs uppercase tracking-widest font-bold hover:text-stone-300 transition-colors">
+                                    <a href={`#section-${idx}`} className="text-xs uppercase tracking-widest font-medium hover:text-stone-300 transition-colors">
                                         {sectionTitle}
                                     </a>
                                 </li>
                             ) : null
                         })}
-                        <li><a href="#pillars" className="text-xs uppercase tracking-widest font-bold hover:text-stone-300 transition-colors">Audience Groups</a></li>
+                        <li><a href="#pillars" className="text-xs uppercase tracking-widest font-medium hover:text-stone-300 transition-colors">Audience Groups</a></li>
                         {resources && resources.length > 0 && (
-                            <li><a href="#resources" className="text-xs uppercase tracking-widest font-bold hover:text-stone-300 transition-colors">Resources</a></li>
+                            <li><a href="#resources" className="text-xs uppercase tracking-widest font-medium hover:text-stone-300 transition-colors">Resources</a></li>
                         )}
-                        <li><a href="#programs" className="text-xs uppercase tracking-widest font-bold hover:text-stone-300 transition-colors">All Programs</a></li>
+                        <li><a href="#programs" className="text-xs uppercase tracking-widest font-medium hover:text-stone-300 transition-colors">All Programs</a></li>
                     </ul>
                 </div>
             </nav>

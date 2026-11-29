@@ -6,7 +6,7 @@ export function Introduction() {
     return (
         <div className="space-y-12">
             <header>
-                <p className="text-xs font-bold text-umber/80 capitalize tracking-[0.4em] mb-4">Section 01</p>
+                <p className="text-xs font-medium text-umber/80 capitalize tracking-[0.4em] mb-4">Section 01</p>
                 <h1 className="text-5xl md:text-8xl font-bold text-charcoal capitalize tracking-tighter leading-none mb-8">
                     Introduction<br />& Governance
                 </h1>
@@ -32,7 +32,7 @@ export function Introduction() {
                     <p className="text-sm text-umber/80 leading-relaxed mb-4">
                         This system is maintained by <a href="mailto:studio@digitalorchard.design" className="text-ochre-dark hover:text-umber transition-colors underline decoration-ochre-dark/60 underline-offset-4 decoration-2">Digital Orchard Design</a>. Changes to core design tokens (brand colors, primary typography) require a review of the institutional brand guidelines.
                     </p>
-                    <ul className="text-[10px] font-bold capitalize tracking-widest text-umber/80 space-y-2 list-none">
+                    <ul className="text-[10px] font-medium capitalize tracking-widest text-umber/80 space-y-2 list-none">
                         <li className="flex items-center gap-2">
                             <span className="w-1.5 h-1.5 bg-ochre" />
                             v1.0.0 — Initial Release (Feb 2026)

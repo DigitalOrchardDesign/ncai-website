@@ -69,7 +69,7 @@ function TemplateCard({ title, type, description }: { title: string, type: strin
     return (
         <div className="bg-ivory border border-umber/10 p-6 space-y-4 hover:border-ochre/50 transition-colors">
             <div>
-                <h4 className="text-lg font-bold text-charcoal">{title}</h4>
+                <h4 className="text-lg font-medium text-charcoal">{title}</h4>
                 <p className="text-[10px] text-umber/80 font-mono mt-1">{type}</p>
             </div>
             <p className="text-sm text-umber/80 leading-relaxed">

@@ -243,7 +243,7 @@ export function ArtistContent({ artist, locale }: ArtistContentProps) {
                                     </div>
                                     <div className="flex-1 space-y-4">
                                         <div className="flex items-center gap-4">
-                                            <span className="text-xs uppercase tracking-widest text-ochre font-bold">
+                                            <span className="text-xs uppercase tracking-widest text-ochre font-medium">
                                                 {post.mediaType === 'film' ? 'VIDEO' : 'STORY'}
                                             </span>
                                             {post.publishedAt && (
@@ -342,7 +342,7 @@ export function ArtistContent({ artist, locale }: ArtistContentProps) {
                                                 })}
                                             />
                                         ) : (
-                                            <div className="w-full h-full flex items-center justify-center text-charcoal/20 text-2xl font-bold">
+                                            <div className="w-full h-full flex items-center justify-center text-charcoal/20 text-2xl font-medium">
                                                 {typeof relName === 'string' ? relName[0]?.toUpperCase() : ''}
                                             </div>
                                         )}
@@ -372,7 +372,7 @@ export function ArtistContent({ artist, locale }: ArtistContentProps) {
                                 >
                                     <h3 className="font-bold text-charcoal leading-snug">{getLocalizedValueAsString(item.title, locale)}</h3>
                                     {item.date && (
-                                        <p className="text-xs tracking-widest text-charcoal/70 mt-4 font-bold uppercase">{new Date(item.date).toLocaleDateString(locale, { month: 'short', year: 'numeric' })}</p>
+                                        <p className="text-xs tracking-widest text-charcoal/70 mt-4 font-medium uppercase">{new Date(item.date).toLocaleDateString(locale, { month: 'short', year: 'numeric' })}</p>
                                     )}
                                 </a>
                             </li>

@@ -123,7 +123,7 @@ export function Book({
                                 <span
                                     aria-hidden="true"
                                     className={cn(
-                                        "block text-sm font-bold leading-tight capitalize tracking-tight",
+                                        "block text-sm font-medium leading-tight capitalize tracking-tight",
                                         isDarkText ? "text-charcoal" : "text-white"
                                     )}
                                     style={{
@@ -146,7 +146,7 @@ export function Book({
                                         </svg>
                                     )}
                                     <p className={cn(
-                                        "text-xs capitalize tracking-widest font-bold opacity-40",
+                                        "text-xs capitalize tracking-widest font-medium opacity-40",
                                         (variant === 'simple' || isDarkText) ? "text-black" : "text-white"
                                     )}>
                                         NCAI Press

@@ -71,7 +71,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                     
                     {/* Mobile Navigation (Horizontal Scroll) */}
                     <div className="lg:hidden col-span-full min-w-0 -mx-6 px-6 md:-mx-12 md:px-12 overflow-x-auto scrollbar-hide pb-4 mb-4 border-b border-black/5">
-                        <nav className="flex flex-nowrap items-center gap-6 text-xs font-bold capitalize tracking-widest text-charcoal/70">
+                        <nav className="flex flex-nowrap items-center gap-6 text-xs font-medium capitalize tracking-widest text-charcoal/70">
                             <a href="#overview" className="hover:text-charcoal transition-colors whitespace-nowrap">{t('overviewLink') || 'Overview'}</a>
                             <a href="#opening-hours" className="hover:text-charcoal transition-colors whitespace-nowrap">{t('hours') || 'Opening Hours'}</a>
                             <a href="#directions-map" className="hover:text-charcoal transition-colors whitespace-nowrap">{t('directionsMapLink') || 'Directions & Map'}</a>
@@ -96,7 +96,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
 
                     {/* Desktop Navigation (Sticky Left Sidebar) */}
                     <div className="hidden lg:block lg:col-span-3 lg:sticky lg:top-[calc(var(--header-height,64px)+2rem)] space-y-8 pr-8">
-                        <nav className="flex flex-col gap-4 text-xs font-bold capitalize tracking-widest text-charcoal/70">
+                        <nav className="flex flex-col gap-4 text-xs font-medium capitalize tracking-widest text-charcoal/70">
                             <a href="#overview" className="hover:text-charcoal transition-colors py-2 border-b border-black/5">{t('overviewLink') || 'Overview'}</a>
                             <a href="#opening-hours" className="hover:text-charcoal transition-colors py-2 border-b border-black/5">{t('hours') || 'Opening Hours'}</a>
                             <a href="#directions-map" className="hover:text-charcoal transition-colors py-2 border-b border-black/5">{t('directionsMapLink') || 'Directions & Map'}</a>
@@ -175,8 +175,8 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                                     {/* Primary Hours Card */}
                                     <div className="p-10 bg-[#FDFBF7] border border-black/5 rounded-sm space-y-8 shadow-sm">
                                         <div className="flex justify-between items-end border-b border-black/5 pb-4">
-                                            <h4 className="text-xs font-bold uppercase tracking-widest text-charcoal/70">Galleries</h4>
-                                            <span className="text-xs uppercase tracking-widest text-amber-600 font-bold">Today</span>
+                                            <h4 className="text-xs font-medium uppercase tracking-widest text-charcoal/70">Galleries</h4>
+                                            <span className="text-xs uppercase tracking-widest text-amber-600 font-medium">Today</span>
                                         </div>
                                         <div className="space-y-4">
                                             {['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'].map((day) => {
@@ -210,19 +210,19 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                                     <div className="p-10 bg-[#1A1A1A] text-white rounded-sm space-y-8 flex flex-col justify-between shadow-xl relative overflow-hidden group">
                                         <div className="absolute bottom-0 right-0 w-48 h-48 bg-white/5 rounded-full translate-y-1/2 translate-x-1/2 blur-3xl group-hover:bg-white/10 transition-all duration-1000" />
                                         <div className="space-y-6 relative z-10">
-                                            <h4 className="text-xs font-bold uppercase tracking-widest text-white/70 border-b border-white/10 pb-4">NCAI Library</h4>
+                                            <h4 className="text-xs font-medium uppercase tracking-widest text-white/70 border-b border-white/10 pb-4">NCAI Library</h4>
                                             <div className="space-y-4">
                                                 <p className="text-lg font-light leading-relaxed text-white/70">
                                                     Accessible to student and researchers by scheduled appointment.
                                                 </p>
-                                                <Link href="/about/library" className="inline-flex items-center text-xs font-bold uppercase tracking-widest text-amber-500 hover:text-white transition-colors gap-4 group/link">
+                                                <Link href="/about/library" className="inline-flex items-center text-xs font-medium uppercase tracking-widest text-amber-500 hover:text-white transition-colors gap-4 group/link">
                                                     Request Access
                                                     <div className="w-8 h-px bg-amber-500/30 group-hover/link:w-12 group-hover/link:bg-white transition-all duration-500" />
                                                 </Link>
                                             </div>
                                         </div>
                                         <div className="pt-8 border-t border-white/10 relative z-10">
-                                            <p className="text-xs uppercase tracking-widest text-amber-500 font-bold mb-2">Admission</p>
+                                            <p className="text-xs uppercase tracking-widest text-amber-500 font-medium mb-2">Admission</p>
                                             <p className="text-3xl font-normal tracking-tighter leading-none">Free entrance for everyone</p>
                                         </div>
                                     </div>
@@ -269,7 +269,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contactInfo?.address || 'NCAI Nairobi')}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="text-white text-xs font-bold uppercase tracking-widest bg-white/10 backdrop-blur-xl px-10 py-6 rounded-full border border-white/20 hover:bg-white hover:text-black hover:border-white transition-all duration-500 pointer-events-auto"
+                                    className="text-white text-xs font-medium uppercase tracking-widest bg-white/10 backdrop-blur-xl px-10 py-6 rounded-full border border-white/20 hover:bg-white hover:text-black hover:border-white transition-all duration-500 pointer-events-auto"
                                 >
                                     Launch Navigation
                                 </a>
@@ -328,11 +328,11 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                             <div className="flex gap-4">
                                 <a href={`tel:${contactInfo?.phone}`} className="flex-1 h-20 border border-black/5 flex flex-col items-center justify-center hover:bg-charcoal hover:text-white transition-all duration-700 group">
                                     <LucidePhone className="w-5 h-5 mb-2 group-hover:scale-110 transition-transform" strokeWidth={1.5} />
-                                    <span className="text-xs font-bold uppercase tracking-widest opacity-70 group-hover:opacity-100">Call Us</span>
+                                    <span className="text-xs font-medium uppercase tracking-widest opacity-70 group-hover:opacity-100">Call Us</span>
                                 </a>
                                 <a href={`mailto:${contactInfo?.email}`} className="flex-1 h-20 border border-black/5 flex flex-col items-center justify-center hover:bg-charcoal hover:text-white transition-all duration-700 group">
                                     <LucideMail className="w-5 h-5 mb-2 group-hover:scale-110 transition-transform" strokeWidth={1.5} />
-                                    <span className="text-xs font-bold uppercase tracking-widest opacity-70 group-hover:opacity-100">Email</span>
+                                    <span className="text-xs font-medium uppercase tracking-widest opacity-70 group-hover:opacity-100">Email</span>
                                 </a>
                             </div>
                         </div>
@@ -361,7 +361,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                                         <div className="pt-10">
                                             <Link 
                                                 href={card.button?.link || card.ctaUrl}
-                                                className="inline-flex items-center text-xs font-bold uppercase tracking-widest text-charcoal group-hover:text-amber-800 transition-colors"
+                                                className="inline-flex items-center text-xs font-medium uppercase tracking-widest text-charcoal group-hover:text-amber-800 transition-colors"
                                             >
                                                 {getLocalizedValue(card.button?.text || card.ctaLabel, locale) || t('learnMore')}
                                                 <div className="ml-4 w-8 h-[1px] bg-charcoal/20 group-hover:bg-amber-800 transition-all duration-700 group-hover:w-12" />

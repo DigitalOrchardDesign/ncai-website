@@ -51,7 +51,7 @@ export function EventFilter({ events, locale }: EventFilterProps) {
                             key={cat}
                             onClick={() => setFilter(cat)}
                             className={cn(
-                                "px-6 py-2 text-xs font-bold capitalize tracking-widest transition-all border",
+                                "px-6 py-2 text-xs font-medium capitalize tracking-widest transition-all border",
                                 filter === cat
                                     ? "bg-charcoal text-off-white border-charcoal shadow-sm"
                                     : "bg-transparent text-charcoal/70 hover:text-charcoal border-charcoal/10 hover:border-charcoal/30"

@@ -44,7 +44,7 @@ export function ResourceGallery({ resources, locale }: ResourceGalleryProps) {
         <section id="resources" className="py-24 bg-white">
             <div className="page-container">
                 <div className="flex flex-col mb-16">
-                    <span className="text-xs uppercase tracking-widest text-ochre-dark font-bold mb-4">
+                    <span className="text-xs uppercase tracking-widest text-ochre-dark font-medium mb-4">
                         {t('subtitle')}
                     </span>
                     <h2 className="text-4xl md:text-5xl font-light tracking-tight text-charcoal mb-6">
@@ -71,7 +71,7 @@ export function ResourceGallery({ resources, locale }: ResourceGalleryProps) {
                                         {title}
                                     </h3>
                                     <div className="flex items-center space-x-2 mt-1">
-                                        <span className="text-xs uppercase tracking-widest text-stone-600 font-bold">
+                                        <span className="text-xs uppercase tracking-widest text-stone-600 font-medium">
                                             {t(`types.${resource.type}`)}
                                             {ageRange && ` — ${ageRange}`}
                                         </span>
@@ -119,7 +119,7 @@ export function ResourceGallery({ resources, locale }: ResourceGalleryProps) {
                                     {/* Size Badge */}
                                     <div className="absolute bottom-6 left-6 flex items-center space-x-2 translate-y-2 opacity-0 group-hover/card:translate-y-0 group-hover/card:opacity-100 transition-all duration-500 delay-100">
                                         <FileText className="w-4 h-4 text-white/60" />
-                                        <span className="text-xs uppercase tracking-widest font-bold text-white/60">
+                                        <span className="text-xs uppercase tracking-widest font-medium text-white/60">
                                             {formatFileSize(resource.fileSize)}
                                         </span>
                                     </div>

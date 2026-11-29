@@ -28,7 +28,7 @@ export function GridSystem() {
                             <div className="space-y-2">
                                 <div className="flex items-center gap-2">
                                     <span className="w-2 h-2 rounded-full bg-ochre"></span>
-                                <h4 className="text-[10px] font-bold capitalize tracking-widest text-charcoal">Global Section Padding</h4>
+                                <h4 className="text-[10px] font-medium capitalize tracking-widest text-charcoal">Global Section Padding</h4>
                                 </div>
                                 <p className="text-sm text-deep-umber/80 leading-relaxed pl-4 border-l border-ochre/20">
                                     Primary rule: Responsive fluid padding using a CSS clamp rule. This ensures a smooth transition between mobile and desktop without layout jumps.
@@ -39,7 +39,7 @@ export function GridSystem() {
                                 <div className="space-y-4">
                                     <span className="text-[9px] font-mono text-deep-umber/80 uppercase">Fluid Implementation</span>
                                     <div className="px-4 py-3 bg-ivory border border-deep-umber/10 rounded-sm">
-                                        <code className="text-[10px] text-ochre font-bold block mb-2">
+                                        <code className="text-[10px] text-ochre font-medium block mb-2">
                                             clamp(1rem, 0.75rem + 1vw, 1.5rem)
                                         </code>
                                         <div className="flex justify-between items-center text-[9px] text-deep-umber/80 font-mono">
@@ -71,12 +71,12 @@ export function GridSystem() {
                             
                             {/* Inner Content Area */}
                             <div className="absolute inset-[clamp(12px,1.5vw,24px)] bg-white shadow-sm flex flex-col items-center justify-center gap-2">
-                                <span className="text-[10px] font-bold text-ochre capitalize tracking-widest">Fluid Safe Zone</span>
+                                <span className="text-[10px] font-medium text-ochre capitalize tracking-widest">Fluid Safe Zone</span>
                                 <span className="text-[8px] text-ochre/70 font-mono">scaling...</span>
                             </div>
 
                             {/* Annotations */}
-                            <div className="absolute top-[4px] left-1/2 -translate-x-1/2 text-[8px] font-bold text-ochre uppercase tracking-tighter bg-ivory px-1 whitespace-nowrap">
+                            <div className="absolute top-[4px] left-1/2 -translate-x-1/2 text-[8px] font-medium text-ochre uppercase tracking-tighter bg-ivory px-1 whitespace-nowrap">
                                 Variable Fluid Padding Rule
                             </div>
                         </div>
@@ -94,7 +94,7 @@ export function GridSystem() {
                     <div className="grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-deep-umber/10">
                         <div className="p-8 space-y-4">
                             <div className="flex items-center justify-between">
-                                <span className="text-[10px] font-bold text-charcoal uppercase tracking-widest">Mobile</span>
+                                <span className="text-[10px] font-medium text-charcoal uppercase tracking-widest">Mobile</span>
                                 <span className="text-[9px] font-mono text-ochre">&lt; 768px</span>
                             </div>
                             <p className="text-xs text-deep-umber/80 leading-relaxed">
@@ -103,7 +103,7 @@ export function GridSystem() {
                         </div>
                         <div className="p-8 space-y-4">
                             <div className="flex items-center justify-between">
-                                <span className="text-[10px] font-bold text-charcoal uppercase tracking-widest">Tablet</span>
+                                <span className="text-[10px] font-medium text-charcoal uppercase tracking-widest">Tablet</span>
                                 <span className="text-[9px] font-mono text-ochre">768px - 1024px</span>
                             </div>
                             <p className="text-xs text-deep-umber/80 leading-relaxed">
@@ -112,7 +112,7 @@ export function GridSystem() {
                         </div>
                         <div className="p-8 space-y-4 bg-ivory/20">
                             <div className="flex items-center justify-between">
-                                <span className="text-[10px] font-bold text-charcoal uppercase tracking-widest">Desktop</span>
+                                <span className="text-[10px] font-medium text-charcoal uppercase tracking-widest">Desktop</span>
                                 <span className="text-[9px] font-mono text-ochre">1024px+</span>
                             </div>
                             <p className="text-xs text-deep-umber/80 leading-relaxed font-medium">
@@ -172,9 +172,9 @@ export function GridSystem() {
                 <div className="bg-white border border-deep-umber/10">
                     <Grid.System>
                         <Grid columns={3} rows={1}>
-                            <Grid.Cell solid className="text-[10px] font-bold italic">Solid Cell</Grid.Cell>
+                            <Grid.Cell solid className="text-[10px] font-medium italic">Solid Cell</Grid.Cell>
                             <Grid.Cell className="text-[10px] font-mono text-charcoal/70">Transparent</Grid.Cell>
-                            <Grid.Cell solid className="text-[10px] font-bold italic">Solid Cell</Grid.Cell>
+                            <Grid.Cell solid className="text-[10px] font-medium italic">Solid Cell</Grid.Cell>
                         </Grid>
                     </Grid.System>
                 </div>
@@ -189,10 +189,10 @@ export function GridSystem() {
                 <div className="bg-white border border-deep-umber/10">
                     <Grid.System>
                         <Grid columns={6} rows={2}>
-                            <Grid.Cell column="span 2" row="span 2" solid className="text-[10px] font-bold">2x2 Solid</Grid.Cell>
+                            <Grid.Cell column="span 2" row="span 2" solid className="text-[10px] font-medium">2x2 Solid</Grid.Cell>
                             <Grid.Cell>3</Grid.Cell>
                             <Grid.Cell>4</Grid.Cell>
-                            <Grid.Cell column="5/7" row="1/3" solid className="text-[10px] font-bold">5+6 Solid</Grid.Cell>
+                            <Grid.Cell column="5/7" row="1/3" solid className="text-[10px] font-medium">5+6 Solid</Grid.Cell>
                             <Grid.Cell>7</Grid.Cell>
                             <Grid.Cell>8</Grid.Cell>
                         </Grid>
@@ -264,7 +264,7 @@ export function GridSystem() {
                 <div className="bg-white border border-deep-umber/10">
                     <Grid.System text-xs>
                         <Grid columns={16} rows={9} height="preserve-aspect-ratio">
-                            <Grid.Cell column="1/17" row="1/10" className="text-xl font-bold italic opacity-20">16:9 Aspect</Grid.Cell>
+                            <Grid.Cell column="1/17" row="1/10" className="text-xl font-medium italic opacity-20">16:9 Aspect</Grid.Cell>
                         </Grid>
                     </Grid.System>
                 </div>

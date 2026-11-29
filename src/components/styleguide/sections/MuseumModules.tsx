@@ -29,13 +29,13 @@ export function MuseumModules() {
                     
                     <div className="grid md:grid-cols-2 gap-8">
                         <div className="space-y-4">
-                            <h4 className="text-sm font-bold text-charcoal">HeaderClientNCAI</h4>
+                            <h4 className="text-sm font-medium text-charcoal">HeaderClientNCAI</h4>
                             <p className="text-xs text-umber/80 leading-relaxed">
                                 Used everywhere except the homepage. Provides a static, two-tiered navigation framework revealing deeper archive and education links. Features a smooth GSAP-powered logo scroll transition to maintain spatial continuity.
                             </p>
                         </div>
                         <div className="space-y-4">
-                            <h4 className="text-sm font-bold text-charcoal">HeaderSwitcher Context</h4>
+                            <h4 className="text-sm font-medium text-charcoal">HeaderSwitcher Context</h4>
                             <p className="text-xs text-umber/80 leading-relaxed">
                                 Operates silently to determine which header to render based on the active route and the `siteSettings` schema retrieved from Sanity. Admins can globally force the legacy standard header if needed.
                             </p>
@@ -73,7 +73,7 @@ export function MuseumModules() {
                     {/* Variant 1: Home Page Style */}
                     <div className="space-y-4">
                         <div className="px-8">
-                            <h4 className="text-sm font-bold text-charcoal uppercase tracking-widest border-l-2 border-ochre pl-3">Variant A: Home Page Style</h4>
+                            <h4 className="text-sm font-medium text-charcoal uppercase tracking-widest border-l-2 border-ochre pl-3">Variant A: Home Page Style</h4>
                             <p className="text-xs text-umber/80 mt-2">Full width, no gaps, 3 columns, 1:1 square aspect ratio.</p>
                         </div>
                         <div className="bg-[#0f0f0f] w-full min-h-[400px]">
@@ -87,7 +87,7 @@ export function MuseumModules() {
                     {/* Variant 2: What's On Style */}
                     <div className="space-y-4">
                         <div className="px-8">
-                            <h4 className="text-sm font-bold text-charcoal uppercase tracking-widest border-l-2 border-ochre pl-3">Variant B: What's On Calendar Style</h4>
+                            <h4 className="text-sm font-medium text-charcoal uppercase tracking-widest border-l-2 border-ochre pl-3">Variant B: What's On Calendar Style</h4>
                             <p className="text-xs text-umber/80 mt-2">Contained with padding, gap-4 spacing, 4 columns, 3:4 portrait aspect ratio.</p>
                         </div>
                         <div className="w-full relative border border-umber/10">
@@ -115,7 +115,7 @@ export function MuseumModules() {
                 <h3 className="text-xs font-bold text-charcoal capitalize tracking-widest border-b border-umber/10 pb-2 inline-block">Result Rows</h3>
                 <div className="bg-stone-50 border border-umber/10 overflow-hidden pb-12">
                     <div className="p-8 border-b border-umber/10 mb-8 bg-white">
-                        <h4 className="text-sm font-bold text-charcoal mb-2">Sectioned Grid Content</h4>
+                        <h4 className="text-sm font-medium text-charcoal mb-2">Sectioned Grid Content</h4>
                         <p className="text-sm text-umber/80 leading-relaxed">
                             Used to chronologically or categorically group items into titled rows, matching the style inspiration of upcoming and current exhibitions. Automatically calculates result counts.
                         </p>

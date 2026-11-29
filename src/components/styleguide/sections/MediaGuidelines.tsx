@@ -46,14 +46,14 @@ export function MediaGuidelines() {
                 <h3 className="text-xs font-bold text-charcoal capitalize tracking-widest border-b border-umber/10 pb-2 inline-block">Artwork Specifications</h3>
                 <div className="grid md:grid-cols-2 gap-8">
                     <div className="space-y-4">
-                        <h4 className="text-sm font-bold text-charcoal">Fidelity</h4>
+                        <h4 className="text-sm font-medium text-charcoal">Fidelity</h4>
                         <p className="text-xs text-umber/80 leading-relaxed">
                             Images of artworks must prioritize accurate color profiles (sRGB) over aggressive artifact-introducing compression. 
                             Sanity's `fit('clip')` should be utilized to maintain aspect ratios accurately instead of generic cropping.
                         </p>
                     </div>
                     <div className="space-y-4">
-                        <h4 className="text-sm font-bold text-charcoal">Alt Text & Accessibility</h4>
+                        <h4 className="text-sm font-medium text-charcoal">Alt Text & Accessibility</h4>
                         <p className="text-xs text-umber/80 leading-relaxed">
                             All decorative images receive `alt=""`. For artworks, the Sanity schema mandates a distinct alternative text string. If none is provided, it falls back to dynamically describing the title and author.
                         </p>

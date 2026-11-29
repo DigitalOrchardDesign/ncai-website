@@ -96,7 +96,7 @@ export function HomeHero({ exhibition, featuredCards, locale }: HomeHeroProps) {
                     <div className="flex flex-col gap-2">
                         {exhibition?.startDate && (
                             <div className="flex flex-col">
-                                <span className="text-xs font-bold tracking-widest capitalize text-charcoal/70 mb-0.5">Opens</span>
+                                <span className="text-xs font-medium tracking-widest capitalize text-charcoal/70 mb-0.5">Opens</span>
                                 <span className="text-2xl md:text-3xl lg:text-3xl font-black tracking-tighter leading-none text-charcoal">
                                     {new Date(exhibition.startDate).toLocaleDateString(locale, { month: 'long', day: 'numeric', year: 'numeric' })}
                                     <span className="ml-4 text-charcoal/70 text-xl md:text-2xl lg:text-2xl">
@@ -108,7 +108,7 @@ export function HomeHero({ exhibition, featuredCards, locale }: HomeHeroProps) {
 
                         {exhibition?.endDate && (
                             <div className="flex flex-col gap-0.5">
-                                <span className="text-xs font-bold tracking-widest capitalize text-charcoal/70">Through</span>
+                                <span className="text-xs font-medium tracking-widest capitalize text-charcoal/70">Through</span>
                                 <span
                                     className="text-xl font-black tracking-tighter leading-none capitalize text-charcoal"
                                 >
@@ -156,7 +156,7 @@ export function HomeHero({ exhibition, featuredCards, locale }: HomeHeroProps) {
                                     >
                                         {cardTitle}
                                     </h3>
-                                    <p className="text-xs font-bold tracking-widest capitalize text-charcoal/70 group-hover:text-charcoal transition-colors">
+                                    <p className="text-xs font-medium tracking-widest capitalize text-charcoal/70 group-hover:text-charcoal transition-colors">
                                         {cardSubtitle}
                                     </p>
                                 </div>

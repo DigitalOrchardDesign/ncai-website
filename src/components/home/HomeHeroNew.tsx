@@ -174,7 +174,7 @@ function SlideContent({ slide, locale, textOnRight = true }: { slide: HeroSlide;
                 <motion.div variants={gv(ENTRANCE.a)} className="mb-4 md:mb-6">
                     {preHeading && (
                         <p 
-                            className="text-sm font-bold mb-4"
+                            className="text-sm font-medium mb-4"
                             style={mutedTextStyle}
                         >
                             {preHeading}
@@ -216,7 +216,7 @@ function SlideContent({ slide, locale, textOnRight = true }: { slide: HeroSlide;
                     <motion.div variants={gv(ENTRANCE.b)} className="flex flex-col gap-y-2 mt-2">
                         {dateLabel && (
                             <span 
-                                className="text-sm md:text-base font-bold"
+                                className="text-sm md:text-base font-medium"
                                 style={mutedTextStyle}
                             >
                                 {dateLabel}
@@ -224,7 +224,7 @@ function SlideContent({ slide, locale, textOnRight = true }: { slide: HeroSlide;
                         )}
                         {location && (
                             <span 
-                                className="text-sm font-bold"
+                                className="text-sm font-medium"
                                 style={mutedTextStyle}
                             >
                                 {location}

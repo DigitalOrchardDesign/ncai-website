@@ -277,7 +277,7 @@ export default function ExitIntentPopup({ settings, works = [] }: ExitIntentPopu
                                             </div>
 
                                             <div className="space-y-4">
-                                                <p className="text-xs font-bold uppercase tracking-widest text-stone-600 mb-6">
+                                                <p className="text-xs font-medium uppercase tracking-widest text-stone-600 mb-6">
                                                     Select your preferences
                                                 </p>
                                                 <div className="grid grid-cols-2 gap-y-6 gap-x-8">

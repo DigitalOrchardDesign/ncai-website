@@ -243,7 +243,7 @@ export default async function ProgramPage({ params }: Props) {
                                     )}
                                 </div>
                                 <div className="space-y-1">
-                                    <span className="text-xs capitalize tracking-widest text-umber font-bold">Exhibition</span>
+                                    <span className="text-xs capitalize tracking-widest text-umber font-medium">Exhibition</span>
                                     <h3 className="text-xl font-bold text-charcoal group-hover:text-umber transition-colors">
                                         {getLocalizedValue(exh.title, locale)}
                                     </h3>

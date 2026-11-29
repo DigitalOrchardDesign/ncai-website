@@ -142,7 +142,7 @@ export default async function TextPage({ params }: { params: Params }) {
                         {typeLabel && (
                             <Link
                                 href={{ pathname: '/texts', query: { type: text.textType } }}
-                                className="block text-xs font-bold text-ochre-dark hover:text-charcoal transition-colors"
+                                className="block text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
                             >
                                 {typeLabel}
                             </Link>
@@ -155,7 +155,7 @@ export default async function TextPage({ params }: { params: Params }) {
                 {typeLabel && (
                     <Link
                         href={{ pathname: '/texts', query: { type: text.textType } }}
-                        className="xl:hidden text-xs font-bold text-ochre-dark hover:text-charcoal transition-colors"
+                        className="xl:hidden text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
                     >
                         {typeLabel}
                     </Link>

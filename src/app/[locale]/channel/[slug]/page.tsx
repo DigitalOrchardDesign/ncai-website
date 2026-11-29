@@ -78,7 +78,7 @@ export default async function ChannelPostPage({ params }: { params: Promise<{ lo
                 {post.tags && post.tags.length > 0 && (
                     <div className="flex gap-4 flex-wrap">
                         {post.tags.map((tag: any, i: number) => (
-                            <span key={i} className="text-xs capitalize tracking-widest text-amber-800 font-bold bg-amber-50 px-4 py-1">
+                            <span key={i} className="text-xs capitalize tracking-widest text-amber-800 font-medium bg-amber-50 px-4 py-1">
                                 {getLocalizedValue(tag.title, locale)}
                             </span>
                         ))}
@@ -112,7 +112,7 @@ export default async function ChannelPostPage({ params }: { params: Promise<{ lo
                                         </div>
                                     )}
                                     <div className="text-left leading-tight">
-                                        <span className="block font-bold text-charcoal text-xs capitalize tracking-wider">
+                                        <span className="block font-medium text-charcoal text-xs capitalize tracking-wider">
                                             {getLocalizedValue(author.name, locale)}
                                         </span>
                                         {author.roles && (
@@ -203,7 +203,7 @@ export default async function ChannelPostPage({ params }: { params: Promise<{ lo
                                 </div>
                                 <Link 
                                     href={`/artists/${artist.slug}`}
-                                    className="inline-flex items-center text-xs font-bold uppercase tracking-widest text-ochre hover:text-amber-900 transition-colors group"
+                                    className="inline-flex items-center text-xs font-medium uppercase tracking-widest text-ochre hover:text-amber-900 transition-colors group"
                                 >
                                     Full Artist Profile
                                     <span className="ml-2 group-hover:translate-x-1 transition-transform">→</span>
@@ -213,7 +213,7 @@ export default async function ChannelPostPage({ params }: { params: Promise<{ lo
 
                         {/* Works Gallery */}
                         <div className="md:col-span-8">
-                            <h4 className="text-xs font-bold uppercase tracking-widest text-umber/80 mb-8">
+                            <h4 className="text-xs font-medium uppercase tracking-widest text-umber/80 mb-8">
                                 Featured Works
                             </h4>
                             {artist.works && artist.works.length > 0 ? (
@@ -235,7 +235,7 @@ export default async function ChannelPostPage({ params }: { params: Promise<{ lo
                                                     )}
                                                 </div>
                                                 <div className="space-y-0.5">
-                                                    <p className="text-xs font-bold text-charcoal truncate uppercase tracking-wider group-hover:text-ochre transition-colors">
+                                                    <p className="text-xs font-medium text-charcoal truncate uppercase tracking-wider group-hover:text-ochre transition-colors">
                                                         {getLocalizedValue(work.title, locale)}
                                                     </p>
                                                     {work.year && (
@@ -257,13 +257,13 @@ export default async function ChannelPostPage({ params }: { params: Promise<{ lo
                             {/* Exhibitions List */}
                             {artist.featuredExhibitions && artist.featuredExhibitions.length > 0 && (
                                 <div className="mt-12 pt-8 border-t border-umber/5">
-                                    <h5 className="text-xs font-bold uppercase tracking-widest text-umber/80 mb-6">Exhibitions</h5>
+                                    <h5 className="text-xs font-medium uppercase tracking-widest text-umber/80 mb-6">Exhibitions</h5>
                                     <div className="flex flex-wrap gap-4">
                                         {artist.featuredExhibitions.map((exh: any) => (
                                             <Link 
                                                 key={exh._id} 
                                                 href={`/exhibitions/${exh.slug}`}
-                                                className="text-xs font-bold uppercase tracking-wider px-4 py-2 bg-umber/[0.03] text-umber/80 hover:bg-umber/[0.08] hover:text-charcoal transition-all border border-umber/5 rounded-full"
+                                                className="text-xs font-medium uppercase tracking-wider px-4 py-2 bg-umber/[0.03] text-umber/80 hover:bg-umber/[0.08] hover:text-charcoal transition-all border border-umber/5 rounded-full"
                                             >
                                                 {getLocalizedValue(exh.title, locale)}
                                             </Link>
@@ -278,7 +278,7 @@ export default async function ChannelPostPage({ params }: { params: Promise<{ lo
 
             <footer className="max-w-3xl mt-16">
                 <ResponsiveDivider variant="straight" weight="thin" className="text-umber/80 mb-8" />
-                <Link href="/channel" className="inline-block text-sm font-bold capitalize tracking-widest text-umber/80 hover:text-amber-800 transition-colors">
+                <Link href="/channel" className="inline-block text-sm font-medium capitalize tracking-widest text-umber/80 hover:text-amber-800 transition-colors">
                     ← Back to Channel
                 </Link>
             </footer>

@@ -85,7 +85,7 @@ export function CalendarView({ events, locale }: CalendarViewProps) {
             {/* Weekdays */}
             <div className="grid grid-cols-7 border-b bg-stone-50">
                 {['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => (
-                    <div key={d} className="py-4 text-center text-xs capitalize tracking-widest font-bold text-charcoal/70">
+                    <div key={d} className="py-4 text-center text-xs capitalize tracking-widest font-medium text-charcoal/70">
                         {d}
                     </div>
                 ))}

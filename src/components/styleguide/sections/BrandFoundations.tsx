@@ -24,7 +24,7 @@ export function BrandFoundations() {
                     </p>
                     <div className="flex gap-4">
                         {['Curated Restraint', 'Architectural Clarity', 'Cultural Intelligence'].map(p => (
-                            <span key={p} className="text-[9px] font-bold capitalize tracking-widest border border-ivory/20 px-3 py-1">{p}</span>
+                            <span key={p} className="text-[9px] font-medium capitalize tracking-widest border border-ivory/20 px-3 py-1">{p}</span>
                         ))}
                     </div>
                 </div>

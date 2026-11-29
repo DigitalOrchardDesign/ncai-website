@@ -105,7 +105,7 @@ export function ChannelCard({ post, locale, variant = 'light' }: ChannelCardProp
                 {post.tags && post.tags.length > 0 && (
                     <div className="flex gap-2 flex-wrap pt-2">
                         {post.tags.slice(0, 3).map((tag: any) => (
-                            <span key={tag._id || Math.random()} className={cn("text-xs capitalize tracking-widest font-bold px-2 py-0.5", isDark ? "text-ochre bg-white/5" : "text-ochre bg-charcoal/5")}>
+                            <span key={tag._id || Math.random()} className={cn("text-xs capitalize tracking-widest font-medium px-2 py-0.5", isDark ? "text-ochre bg-white/5" : "text-ochre bg-charcoal/5")}>
                                 {getLocalizedValue(tag.title, locale)}
                             </span>
                         ))}

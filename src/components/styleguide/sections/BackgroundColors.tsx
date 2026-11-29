@@ -9,7 +9,7 @@ export function BackgroundColors() {
     return (
         <section className="space-y-16">
             <header className="space-y-4">
-                <p className="text-[10px] font-bold tracking-widest text-deep-umber/80 uppercase">16. Background Colors</p>
+                <p className="text-[10px] font-medium tracking-widest text-deep-umber/80 uppercase">16. Background Colors</p>
                 <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-charcoal capitalize">Page Background Colors</h2>
                 <div className="max-w-3xl space-y-6 text-charcoal/80 leading-relaxed font-serif text-lg md:text-xl">
                     <p>

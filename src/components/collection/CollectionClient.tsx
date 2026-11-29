@@ -278,7 +278,7 @@ export function CollectionClient({ locale, items, artists }: CollectionClientPro
                                             </svg>
                                         )}
                                     </div>
-                                    <span className="text-xs font-bold uppercase tracking-widest text-white/60 group-hover:text-white transition-colors">
+                                    <span className="text-xs font-medium uppercase tracking-widest text-white/60 group-hover:text-white transition-colors">
                                         {t('worksWithImages')}
                                     </span>
                                 </label>
@@ -495,7 +495,7 @@ function ArtistCard({ group, locale, isExpanded, onToggle }: { group: ArtistGrou
                     {group.slug ? (
                         <Link
                             href={`/${locale}/artists/${group.slug}`}
-                            className="text-lg md:text-xl font-bold text-white hover:text-white/60 transition-colors uppercase tracking-tight leading-tight block"
+                            className="text-lg md:text-xl font-medium text-white hover:text-white/60 transition-colors uppercase tracking-tight leading-tight block"
                         >
                             {group.name}
                         </Link>

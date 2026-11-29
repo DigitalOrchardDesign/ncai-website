@@ -70,7 +70,7 @@ export function NewsletterSignup() {
                 <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full px-6 py-4 bg-white text-black font-bold hover:bg-white/90 transition-all duration-200 disabled:opacity-50 text-sm"
+                    className="w-full px-6 py-4 bg-white text-black font-medium hover:bg-white/90 transition-all duration-200 disabled:opacity-50 text-sm"
                 >
                     {status === 'loading' ? 'Subscribing...' : 'Subscribe'}
                 </button>

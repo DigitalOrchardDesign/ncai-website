@@ -25,10 +25,10 @@ export function ComponentLibrary() {
                 <div className="grid md:grid-cols-2 gap-12">
                     <div className="space-y-8">
                         <div className="flex flex-wrap gap-4 items-center">
-                            <button className="px-8 py-3 bg-charcoal text-sun-bleached-paper text-[10px] font-bold capitalize tracking-[0.2em] hover:bg-deep-umber transition-colors">
+                            <button className="px-8 py-3 bg-charcoal text-sun-bleached-paper text-[10px] font-medium capitalize tracking-[0.2em] hover:bg-deep-umber transition-colors">
                                 Primary Action
                             </button>
-                            <button className="px-8 py-3 border border-charcoal text-charcoal text-[10px] font-bold capitalize tracking-[0.2em] hover:bg-sun-bleached-paper hover:text-charcoal transition-all">
+                            <button className="px-8 py-3 border border-charcoal text-charcoal text-[10px] font-medium capitalize tracking-[0.2em] hover:bg-sun-bleached-paper hover:text-charcoal transition-all">
                                 Outline Action
                             </button>
                         </div>
@@ -37,7 +37,7 @@ export function ComponentLibrary() {
                         </p>
                     </div>
                     <div className="space-y-4">
-                        <button className="text-[10px] font-bold text-rich-blue capitalize tracking-[0.2em] hover:text-deep-umber transition-colors underline underline-offset-4">
+                        <button className="text-[10px] font-medium text-rich-blue capitalize tracking-[0.2em] hover:text-deep-umber transition-colors underline underline-offset-4">
                             Link Action Style
                         </button>
                         <p className="text-sm text-deep-umber/80 leading-relaxed">

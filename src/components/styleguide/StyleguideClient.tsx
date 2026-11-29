@@ -66,7 +66,7 @@ export function StyleguideClient() {
                         <p className="text-[10px] text-deep-umber/80 capitalize tracking-[0.3em]">
                             Nairobi Contemporary Art Institute — 2026
                         </p>
-                        <nav aria-label="Styleguide tabs" className="flex gap-8 text-[10px] font-bold capitalize tracking-widest text-deep-umber/80">
+                        <nav aria-label="Styleguide tabs" className="flex gap-8 text-[10px] font-medium capitalize tracking-widest text-deep-umber/80">
                             <button type="button" className="hover:text-ochre">GitHub</button>
                             <button type="button" className="hover:text-ochre">Sanity</button>
                             <button type="button" className="hover:text-ochre">Docs</button>

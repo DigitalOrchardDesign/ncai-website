@@ -13,13 +13,13 @@ const COLORS = [
 ]
 
 const GEIST_HEADINGS = [
-    { id: '72', size: '72px', line: '72px', spacing: '-4.32px' },
-    { id: '64', size: '64px', line: '64px', spacing: '-3.84px' },
-    { id: '56', size: '56px', line: '56px', spacing: '-3.36px' },
-    { id: '48', size: '48px', line: '56px', spacing: '-2.88px' },
-    { id: '40', size: '40px', line: '48px', spacing: '-2.40px' },
-    { id: '32', size: '32px', line: '40px', spacing: '-1.28px' },
-    { id: '24', size: '24px', line: '32px', spacing: '-0.96px' },
+    { id: '72', size: '72px', line: '72px', spacing: '-2.16px' },
+    { id: '64', size: '64px', line: '64px', spacing: '-1.92px' },
+    { id: '56', size: '56px', line: '56px', spacing: '-1.68px' },
+    { id: '48', size: '48px', line: '56px', spacing: '-1.44px' },
+    { id: '40', size: '40px', line: '48px', spacing: '-1.20px' },
+    { id: '32', size: '32px', line: '40px', spacing: '-0.64px' },
+    { id: '24', size: '24px', line: '32px', spacing: '-0.48px' },
 ]
 
 const GEIST_COPY = [
@@ -50,8 +50,8 @@ export function DesignTokens() {
                         <div key={color.name} className="flex gap-4 items-center">
                             <div className={`w-20 h-20 shrink-0 shadow-sm ${color.class}`} />
                             <div>
-                                <h4 className="text-[10px] font-bold text-deep-umber/80 capitalize tracking-widest mb-1">{color.type}</h4>
-                                <h5 className="text-sm font-bold text-charcoal capitalize tracking-tighter">{color.name}</h5>
+                                <h4 className="text-[10px] font-medium text-deep-umber/80 capitalize tracking-widest mb-1">{color.type}</h4>
+                                <h5 className="text-sm font-medium text-charcoal capitalize tracking-tighter">{color.name}</h5>
                                 <div className="mt-2 flex gap-2">
                                     <code className="text-[10px] bg-charcoal/5 px-1.5 py-0.5 text-charcoal/70 lowercase">{color.token}</code>
                                     <code className="text-[10px] bg-charcoal/5 px-1.5 py-0.5 text-charcoal/70">{color.hex}</code>
@@ -62,7 +62,7 @@ export function DesignTokens() {
                 </div>
             </section>
 
-            {/* Typography Scale — Helvetica Neue */}
+            {/* Typography Scale — Geist */}
             <section className="space-y-12">
                 <header className="border-b border-deep-umber/10 pb-4">
                     <h3 className="text-xs font-bold text-charcoal capitalize tracking-widest mb-2">Typography Scale</h3>
@@ -72,7 +72,7 @@ export function DesignTokens() {
                 <div className="grid lg:grid-cols-2 gap-16">
                     {/* Headings */}
                     <div className="space-y-8">
-                        <h4 className="text-[10px] font-bold text-deep-umber/80 capitalize tracking-widest border-l-2 border-ochre pl-3">Headings</h4>
+                        <h4 className="text-[10px] font-medium text-deep-umber/80 capitalize tracking-widest border-l-2 border-ochre pl-3">Headings</h4>
                         <div className="space-y-6">
                             {GEIST_HEADINGS.map(h => (
                                 <div key={h.id} className="group">
@@ -94,7 +94,7 @@ export function DesignTokens() {
                     {/* Copy & Labels */}
                     <div className="space-y-12">
                         <div className="space-y-8">
-                            <h4 className="text-[10px] font-bold text-deep-umber/80 capitalize tracking-widest border-l-2 border-rich-blue pl-3">Copy (Body)</h4>
+                            <h4 className="text-[10px] font-medium text-deep-umber/80 capitalize tracking-widest border-l-2 border-rich-blue pl-3">Copy (Body)</h4>
                             <div className="space-y-8">
                                 {GEIST_COPY.map(c => (
                                     <div key={c.id}>
@@ -113,7 +113,7 @@ export function DesignTokens() {
                         </div>
 
                         <div className="pt-8 border-t border-deep-umber/5">
-                            <h4 className="text-[10px] font-bold text-deep-umber/80 capitalize tracking-widest border-l-2 border-charcoal pl-3 mb-6">Font Families</h4>
+                            <h4 className="text-[10px] font-medium text-deep-umber/80 capitalize tracking-widest border-l-2 border-charcoal pl-3 mb-6">Font Families</h4>
                             <div className="grid grid-cols-2 gap-8">
                                 <div className="space-y-2">
                                     <span className="text-[9px] font-mono text-deep-umber/80 capitalize">Sans (Primary)</span>

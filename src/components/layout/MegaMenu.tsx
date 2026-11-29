@@ -82,7 +82,7 @@ export function MegaMenu({ isOpen, activeCategory, columns, onClose, featuredIma
                                                 <li key={`${link.label}-${link.href}`}>
                                                     <Link
                                                         href={link.href}
-                                                        className="text-lg font-bold text-charcoal hover:text-ochre transition-colors group flex items-center gap-2"
+                                                        className="text-lg font-medium text-charcoal hover:text-ochre transition-colors group flex items-center gap-2"
                                                         onClick={onClose}
                                                     >
                                                         <span className="relative">
@@ -151,7 +151,7 @@ export function MegaMenu({ isOpen, activeCategory, columns, onClose, featuredIma
                                                             <div className="pointer-events-none absolute bottom-full right-0 mb-3 w-[250px] opacity-0 translate-y-2 group-hover/info:opacity-100 group-hover/info:translate-y-0 transition-all duration-300 z-40">
                                                                 <div className="bg-white/95 backdrop-blur-xl border border-charcoal/10 p-4 text-xs text-charcoal/90 leading-relaxed shadow-2xl">
                                                                     <div className="flex flex-col gap-2">
-                                                                        <span className="text-xs uppercase tracking-widest text-ochre font-bold">Image Information</span>
+                                                                        <span className="text-xs uppercase tracking-widest text-ochre font-medium">Image Information</span>
                                                                         <p className="font-normal italic">
                                                                             {imgAsset?.caption && Array.isArray(imgAsset.caption) 
                                                                                 ? (imgAsset.caption.find((c: any) => c._key === locale)?.value || imgAsset.caption[0]?.value)
@@ -173,7 +173,7 @@ export function MegaMenu({ isOpen, activeCategory, columns, onClose, featuredIma
                         {/* High-Converting Quick Action Bar */}
                         <div className="bg-charcoal/[0.03] border-t border-charcoal/10 py-5">
                             <div className="page-container flex flex-col sm:flex-row justify-between items-center gap-4">
-                                <div className="flex items-center gap-8 text-xs tracking-normal text-charcoal/70 font-bold">
+                                <div className="flex items-center gap-8 text-xs tracking-normal text-charcoal/70 font-medium">
                                     <span className="text-charcoal/70">Nairobi Contemporary Art Institute</span>
                                     <Link href="/visit" className="hover:text-ochre transition-colors">Plan your visit</Link>
                                     <Link href="/about" className="hover:text-ochre transition-colors">The Institute</Link>
@@ -181,14 +181,14 @@ export function MegaMenu({ isOpen, activeCategory, columns, onClose, featuredIma
                                 <div className="flex items-center gap-6">
                                     <Link 
                                         href="/get-involved#membership" 
-                                        className="text-xs tracking-normal font-bold text-charcoal bg-ochre/20 border border-ochre/30 px-4 py-2 hover:bg-ochre hover:text-black transition-all"
+                                        className="text-xs tracking-normal font-medium text-charcoal bg-ochre/20 border border-ochre/30 px-4 py-2 hover:bg-ochre hover:text-black transition-all"
                                         onClick={onClose}
                                     >
                                         Become a Member
                                     </Link>
                                     <Link 
                                         href="/visit" 
-                                        className="text-xs tracking-normal font-bold text-white bg-charcoal px-4 py-2 hover:bg-charcoal/80 transition-all"
+                                        className="text-xs tracking-normal font-medium text-white bg-charcoal px-4 py-2 hover:bg-charcoal/80 transition-all"
                                         onClick={onClose}
                                     >
                                         Book Tickets

@@ -13,7 +13,7 @@ export function StubSection({ id, title, description, phase = "3-5" }: StubSecti
     return (
         <div id={id} className="min-h-[40vh] py-12 flex flex-col justify-center">
             <div className="flex items-center gap-4 mb-6">
-                <span className="text-xs font-bold text-ochre capitalize tracking-[0.2em] px-2 py-1 bg-ochre/10">
+                <span className="text-xs font-medium text-ochre capitalize tracking-[0.2em] px-2 py-1 bg-ochre/10">
                     Coming Soon — Phase {phase}
                 </span>
             </div>

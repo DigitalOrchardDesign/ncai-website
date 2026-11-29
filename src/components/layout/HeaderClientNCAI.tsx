@@ -337,7 +337,7 @@ export function HeaderClientNCAI({ locale, openingStatus, navLinks = [], utility
                                     </div>
                                     <div ref={runwaySmRef} className="flex w-max items-center whitespace-nowrap">
                                         <Logo className="h-8 w-auto me-4" />
-                                        <span className="text-xl font-bold tracking-tight">{t('title')}</span>
+                                        <span className="text-xl font-medium tracking-tight">{t('title')}</span>
                                     </div>
                                 </div>
 
@@ -374,8 +374,8 @@ export function HeaderClientNCAI({ locale, openingStatus, navLinks = [], utility
                                     ))
                                 ) : (
                                     <>
-                                        <Link href="#" className="opacity-80 hover:opacity-100 text-xs font-bold tracking-normal transition-opacity">Shop</Link>
-                                        <Link href="/get-involved#membership" className="opacity-80 hover:opacity-100 text-xs font-bold tracking-normal transition-opacity">Membership</Link>
+                                        <Link href="#" className="opacity-80 hover:opacity-100 text-xs font-medium tracking-normal transition-opacity">Shop</Link>
+                                        <Link href="/get-involved#membership" className="opacity-80 hover:opacity-100 text-xs font-medium tracking-normal transition-opacity">Membership</Link>
                                     </>
                                 )}
                                 <LanguageSwitcher />
@@ -389,7 +389,7 @@ export function HeaderClientNCAI({ locale, openingStatus, navLinks = [], utility
                                         <Link
                                             key={`${link.label}-${link.href}-${idx}`}
                                             href={link.href}
-                                            className="text-lg md:text-xl font-bold tracking-tight relative py-2 group hover:opacity-70 transition-opacity"
+                                            className="text-lg md:text-xl font-medium tracking-tight relative py-2 group hover:opacity-70 transition-opacity"
                                             onMouseEnter={() => handleMouseEnter(idx)}
                                         >
                                             {link.label}

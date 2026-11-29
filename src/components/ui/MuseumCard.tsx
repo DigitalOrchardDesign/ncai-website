@@ -27,7 +27,7 @@ export function MuseumCard({ data, className, aspectRatio = "aspect-square", pri
 
     const text = (
         <>
-            <div className="flex justify-between items-start gap-4 text-xs font-bold">
+            <div className="flex justify-between items-start gap-4 text-xs font-medium">
                 <span>{label}</span>
                 {date && <span>{date}</span>}
             </div>
@@ -77,8 +77,8 @@ export function MuseumCard({ data, className, aspectRatio = "aspect-square", pri
             {/* Touch fallback: caption below the image */}
             {hasImage && (
                 <div className="hidden [@media(hover:none)]:block pt-3 text-charcoal">
-                    <p className="text-xs font-bold">{label}{date ? ` · ${date}` : ''}</p>
-                    <p className="text-lg font-bold leading-tight mt-1">{title}</p>
+                    <p className="text-xs font-medium">{label}{date ? ` · ${date}` : ''}</p>
+                    <p className="text-lg font-medium leading-tight mt-1">{title}</p>
                     {subtitle && <p className="text-sm font-normal mt-1">{subtitle}</p>}
                 </div>
             )}

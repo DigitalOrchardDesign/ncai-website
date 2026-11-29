@@ -47,7 +47,7 @@ export function ArtistIndex({ artists, locale }: ArtistIndexProps) {
     return (
         <div className="space-y-16">
             {/* Scope filter: an artist can be in both */}
-            <div role="group" aria-label={t('filterLabel')} className="flex flex-wrap gap-6 text-sm font-bold">
+            <div role="group" aria-label={t('filterLabel')} className="flex flex-wrap gap-6 text-sm font-medium">
                 {(['all', 'exhibited', 'collection'] as const).map(key => (
                     <button
                         key={key}

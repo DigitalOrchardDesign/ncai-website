@@ -35,7 +35,7 @@ export function StyleguideNav({ activeSection, onSectionChange }: StyleguideNavP
                     key={section.id}
                     onClick={() => onSectionChange(section.id)}
                     className={cn(
-                        "text-left px-4 py-2 text-xs font-bold capitalize tracking-widest transition-all",
+                        "text-left px-4 py-2 text-xs font-medium capitalize tracking-widest transition-all",
                         "hover:bg-ivory hover:text-charcoal",
                         activeSection === section.id
                             ? "bg-charcoal text-ivory border-l-4 border-ochre"

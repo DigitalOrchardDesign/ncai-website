@@ -122,7 +122,7 @@ export function ExhibitHeroSplit({
                                 )}
 
                                 <div className="pt-4 flex flex-col gap-1">
-                                    <div className={cn("text-sm md:text-base font-bold tracking-tight", textColor === 'white' ? 'text-white' : 'text-charcoal')}>
+                                    <div className={cn("text-sm md:text-base font-medium tracking-tight", textColor === 'white' ? 'text-white' : 'text-charcoal')}>
                                         {formatExhibitionDate(startDate, endDate, locale)}
                                     </div>
                                     {(location || admission) && (

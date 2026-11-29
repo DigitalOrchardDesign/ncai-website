@@ -136,7 +136,7 @@ export function TextRow({ text, locale }: { text: any; locale: string }) {
                 )}
             </p>
             {(text.pdfUrl || eventSlug) && (
-                <p className="relative z-10 col-start-2 md:col-start-2 flex gap-4 text-xs font-bold md:col-span-2">
+                <p className="relative z-10 col-start-2 md:col-start-2 flex gap-4 text-xs font-medium md:col-span-2">
                     {text.pdfUrl && (
                         <a href={`${text.pdfUrl}?dl=`} className="underline underline-offset-4 hover:no-underline text-charcoal">
                             {t('pdf')}

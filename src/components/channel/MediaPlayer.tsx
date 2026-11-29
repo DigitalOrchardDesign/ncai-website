@@ -231,7 +231,7 @@ export function MediaPlayer({ type, url, audioUrl, thumbnail }: MediaPlayerProps
                     {hasError ? (
                         <div className="flex flex-col items-center justify-center h-full text-white p-6 text-center">
                             <X className="w-12 h-12 mb-4 opacity-50" />
-                            <p className="text-sm font-bold capitalize tracking-widest opacity-80">Video failed to load</p>
+                            <p className="text-sm font-medium capitalize tracking-widest opacity-80">Video failed to load</p>
                             <button 
                                 onClick={() => { setHasError(false); setMounted(false); setTimeout(() => setMounted(true), 10); }}
                                 className="mt-4 flex items-center gap-2 text-xs uppercase tracking-widest bg-white/10 px-4 py-2 hover:bg-white/20 transition-colors"
@@ -274,7 +274,7 @@ export function MediaPlayer({ type, url, audioUrl, thumbnail }: MediaPlayerProps
                             )}>
                                 {isTheater && (
                                     <div className="flex flex-col items-start gap-1">
-                                        <span className="text-xs uppercase tracking-widest text-white font-bold bg-charcoal/80 px-4 py-2 backdrop-blur-md shadow-2xl ring-1 ring-white/20">
+                                        <span className="text-xs uppercase tracking-widest text-white font-medium bg-charcoal/80 px-4 py-2 backdrop-blur-md shadow-2xl ring-1 ring-white/20">
                                             Theater Mode
                                         </span>
                                     </div>

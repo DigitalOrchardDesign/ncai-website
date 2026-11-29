@@ -51,7 +51,7 @@ export function AboutSubNav({ locale }: AboutSubNavProps) {
                                 key={item.href}
                                 href={item.href}
                                 className={cn(
-                                    "text-sm md:text-base font-bold uppercase tracking-widest whitespace-nowrap transition-all duration-300 relative py-2",
+                                    "text-sm md:text-base font-medium uppercase tracking-widest whitespace-nowrap transition-all duration-300 relative py-2",
                                     isActive 
                                         ? "text-umber" 
                                         : "text-charcoal/70 hover:text-charcoal"

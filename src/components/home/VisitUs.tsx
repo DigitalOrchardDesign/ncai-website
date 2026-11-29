@@ -105,7 +105,7 @@ export function VisitUs({ locale, hours, specialStatus, contactInfo, labels }: V
                             {tomorrowLine && <p>{tomorrowLine}</p>}
                         </div>
                     )}
-                    <Link href="/visit#opening-hours" className="mt-3 text-sm font-bold text-white/80 transition-colors duration-[600ms] hover:text-white">
+                    <Link href="/visit#opening-hours" className="mt-3 text-sm font-medium text-white/80 transition-colors duration-[600ms] hover:text-white">
                         {labels.fullHours}
                     </Link>
                 </div>
@@ -117,11 +117,11 @@ export function VisitUs({ locale, hours, specialStatus, contactInfo, labels }: V
                         {contactInfo?.phone && `\n${contactInfo.phone}`}
                     </address>
                     {mapHref ? (
-                        <a href={mapHref} target="_blank" rel="noopener noreferrer" className="mt-3 text-sm font-bold text-white/80 transition-colors duration-[600ms] hover:text-white">
+                        <a href={mapHref} target="_blank" rel="noopener noreferrer" className="mt-3 text-sm font-medium text-white/80 transition-colors duration-[600ms] hover:text-white">
                             {labels.viewMap}
                         </a>
                     ) : (
-                        <Link href="/visit#directions-map" className="mt-3 text-sm font-bold text-white/80 transition-colors duration-[600ms] hover:text-white">
+                        <Link href="/visit#directions-map" className="mt-3 text-sm font-medium text-white/80 transition-colors duration-[600ms] hover:text-white">
                             {labels.viewMap}
                         </Link>
                     )}

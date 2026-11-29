@@ -298,7 +298,7 @@ export function WhatsOnClient({ items, locale, noticeBarSettings, showYearNav = 
                     <button onClick={handlePrevDay} className="p-2 text-black hover:text-[#666] transition-colors">
                         <ArrowLeft className="w-6 h-6 font-light" strokeWidth={1} />
                     </button>
-                    <span className="font-bold text-sm tracking-widest">{monthShort} {day}</span>
+                    <span className="font-medium text-sm tracking-widest">{monthShort} {day}</span>
                     <button onClick={handleNextDay} className="p-2 text-black hover:text-[#666] transition-colors">
                         <ArrowRight className="w-6 h-6 font-light" strokeWidth={1} />
                     </button>
@@ -420,7 +420,7 @@ export function WhatsOnClient({ items, locale, noticeBarSettings, showYearNav = 
                                                     <button
                                                         onClick={() => jumpToYear(y)}
                                                         className={cn(
-                                                            "text-sm font-bold tracking-widest transition-colors",
+                                                            "text-sm font-medium tracking-widest transition-colors",
                                                             activeYear === y ? "text-[#1a1a1a] underline underline-offset-4" : "text-[#1a1a1a]/70 hover:text-[#1a1a1a]"
                                                         )}
                                                     >
@@ -440,7 +440,7 @@ export function WhatsOnClient({ items, locale, noticeBarSettings, showYearNav = 
                                                     key={y}
                                                     onClick={() => jumpToYear(y)}
                                                     className={cn(
-                                                        "shrink-0 text-sm font-bold tracking-widest transition-colors",
+                                                        "shrink-0 text-sm font-medium tracking-widest transition-colors",
                                                         activeYear === y ? "text-[#1a1a1a] underline underline-offset-4" : "text-[#1a1a1a]/70"
                                                     )}
                                                 >

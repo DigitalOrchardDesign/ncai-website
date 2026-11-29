@@ -284,7 +284,7 @@ export function HeaderClient({ locale, openingStatus, navLinks = [] }: HeaderCli
                                 onMouseEnter={closeMegaMenu}
                             >
                                 {/* Dynamic Runway - Provides the measurement for the multi-language title (absolute so it doesn't affect initial width) */}
-                                <div ref={runwayRef} className="absolute hidden md:block opacity-0 pointer-events-none whitespace-nowrap text-lg lg:text-xl font-bold tracking-tight px-2">
+                                <div ref={runwayRef} className="absolute hidden md:block opacity-0 pointer-events-none whitespace-nowrap text-lg lg:text-xl font-medium tracking-tight px-2">
                                     {t('title')}
                                 </div>
 
@@ -297,7 +297,7 @@ export function HeaderClient({ locale, openingStatus, navLinks = [] }: HeaderCli
                                 {/* Target State: Full Title (revealed on scroll) */}
                                 <div
                                     ref={fullLogoRef}
-                                    className="hidden md:block absolute left-0 whitespace-nowrap text-lg lg:text-xl font-bold tracking-tight text-umber opacity-0"
+                                    className="hidden md:block absolute left-0 whitespace-nowrap text-lg lg:text-xl font-medium tracking-tight text-umber opacity-0"
                                     aria-hidden="true"
                                 >
                                     {t('title')}
@@ -312,7 +312,7 @@ export function HeaderClient({ locale, openingStatus, navLinks = [] }: HeaderCli
                                     <Link
                                         key={`${link.href}-${idx}`}
                                         href={link.href}
-                                        className="text-sm font-bold transition-all duration-200 tracking-normal text-deep-umber hover:text-ochre relative py-4 group"
+                                        className="text-sm font-medium transition-all duration-200 tracking-normal text-deep-umber hover:text-ochre relative py-4 group"
                                         onMouseEnter={() => handleMouseEnter(idx)}
                                     >
                                         {link.label}
@@ -410,7 +410,7 @@ export function HeaderClient({ locale, openingStatus, navLinks = [] }: HeaderCli
                                                 <Link
                                                     key={(sublink?.href || '') + j}
                                                     href={sublink?.href || '#'}
-                                                    className="text-lg font-bold text-rich-blue/60 hover:text-ochre"
+                                                    className="text-lg font-medium text-rich-blue/60 hover:text-ochre"
                                                     onClick={() => setIsMobileMenuOpen(false)}
                                                 >
                                                     {sublink?.label}

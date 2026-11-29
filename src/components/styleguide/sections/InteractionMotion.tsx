@@ -52,7 +52,7 @@ export function InteractionMotion() {
                     <h3 className="text-xs font-bold capitalize tracking-widest text-umber/80">GSAP Core Check</h3>
                     <div
                         ref={boxRef}
-                        className="w-20 h-20 bg-ochre flex items-center justify-center text-ivory font-bold text-xs"
+                        className="w-20 h-20 bg-ochre flex items-center justify-center text-ivory font-medium text-xs"
                     >
                         GSAP
                     </div>
@@ -64,7 +64,7 @@ export function InteractionMotion() {
                 <div className="p-8 border border-umber/10 bg-white space-y-4 scroll-section overflow-hidden">
                     <h3 className="text-xs font-bold capitalize tracking-widest text-umber/80">ScrollTrigger Check</h3>
                     <div className="h-40 relative border-l border-dashed border-umber/20 pl-4">
-                        <div className="scroll-box w-16 h-16 bg-charcoal flex items-center justify-center text-ivory font-bold text-[10px] capitalize">
+                        <div className="scroll-box w-16 h-16 bg-charcoal flex items-center justify-center text-ivory font-medium text-[10px] capitalize">
                             Scroll Me
                         </div>
                     </div>
@@ -78,15 +78,15 @@ export function InteractionMotion() {
                 <h3 className="text-2xl font-bold tracking-tighter capitalize">Motion Principles</h3>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div className="space-y-2">
-                        <h4 className="text-ochre font-bold capitalize text-xs tracking-widest">01 Curvilinear</h4>
+                        <h4 className="text-ochre font-medium capitalize text-xs tracking-widest">01 Curvilinear</h4>
                         <p className="text-xs text-ivory/60 leading-relaxed">Motion follows natural, non-linear paths, reflecting the organic growth of art history.</p>
                     </div>
                     <div className="space-y-2">
-                        <h4 className="text-ochre font-bold capitalize text-xs tracking-widest">02 Purposeful</h4>
+                        <h4 className="text-ochre font-medium capitalize text-xs tracking-widest">02 Purposeful</h4>
                         <p className="text-xs text-ivory/60 leading-relaxed">No motion for its own sake. Every transition must serve hierarchical clarity or narrative flow.</p>
                     </div>
                     <div className="space-y-2">
-                        <h4 className="text-ochre font-bold capitalize text-xs tracking-widest">03 Accessible</h4>
+                        <h4 className="text-ochre font-medium capitalize text-xs tracking-widest">03 Accessible</h4>
                         <p className="text-xs text-ivory/60 leading-relaxed">Respect <code>prefers-reduced-motion</code>. Provide static alternatives for all essential navigation.</p>
                     </div>
                 </div>

@@ -29,7 +29,7 @@ export function PressResources({ pressKitUrl, exhibitionGuideUrl }: PressResourc
                             <a
                                 href={pressKitUrl}
                                 download
-                                className="shrink-0 text-sm font-bold underline underline-offset-4 hover:no-underline"
+                                className="shrink-0 text-sm font-medium underline underline-offset-4 hover:no-underline"
                                 aria-label="Download Read press release"
                             >
                                 Download
@@ -47,7 +47,7 @@ export function PressResources({ pressKitUrl, exhibitionGuideUrl }: PressResourc
                             <a
                                 href={exhibitionGuideUrl}
                                 download
-                                className="shrink-0 text-sm font-bold underline underline-offset-4 hover:no-underline"
+                                className="shrink-0 text-sm font-medium underline underline-offset-4 hover:no-underline"
                                 aria-label="Download Read exhibition guide"
                             >
                                 Download

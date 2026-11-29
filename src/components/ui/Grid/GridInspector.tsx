@@ -50,7 +50,7 @@ export function GridInspector() {
                             key={i}
                             className="h-full border-x border-rich-blue/20 bg-rich-blue/5 flex items-start justify-center pt-2"
                         >
-                            <span className="text-xs font-mono text-rich-blue/40 font-bold">{i + 1}</span>
+                            <span className="text-xs font-mono text-rich-blue/40 font-medium">{i + 1}</span>
                         </div>
                     ))}
                 </div>

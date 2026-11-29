@@ -112,7 +112,7 @@
   --container-reading: 40rem;
   --container-reading-wide: 64rem;
 
-  /* Font Weights — 4 tiers: Light 300 / Regular 400 / Medium 500 / Bold 700.
+  /* Font Weights — Geist hierarchy: 4 tiers (Light 300 / Regular 400 / Medium 500 / Bold 700).
      All Tailwind weight utilities remap into these so the client hierarchy stays consistent
      app-wide. (Tailwind v4 ignores tailwind.config.js here — no @config link — so remap must
      live in @theme.) Light is display-only (text-4xl+). Medium is for subheadings and UI labels.
@@ -243,7 +243,10 @@ html {
 
 @layer utilities {
 
-  /* Geist-Inspired Typography Utilities */
+  /* Geist-Inspired Typography Utilities
+     @deprecated — use the Tailwind type scale (text-7xl, text-6xl, text-5xl, …) instead.
+     These custom utilities duplicate the scale and will be removed in a future cleanup.
+     Kept for backward compatibility only; do not use in new code. */
   .text-heading-72 {
     font-size: 72px;
     line-height: 72px;

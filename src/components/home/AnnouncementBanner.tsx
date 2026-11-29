@@ -109,7 +109,7 @@ export function AnnouncementBanner({ data, locale }: AnnouncementBannerProps) {
           <div className="flex items-start justify-between gap-8 mb-8">
             <div className="flex-1">
               {preHeading && (
-                <p className="text-xs md:text-xs uppercase tracking-widest font-bold text-white/70 mb-6">
+                <p className="text-xs md:text-xs uppercase tracking-widest font-medium text-white/70 mb-6">
                   {preHeading}
                 </p>
               )}
@@ -154,7 +154,7 @@ export function AnnouncementBanner({ data, locale }: AnnouncementBannerProps) {
                 href={data.ctaUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-4 text-xs font-bold uppercase tracking-widest text-white"
+                className="group inline-flex items-center gap-4 text-xs font-medium uppercase tracking-widest text-white"
               >
                 <span className="border-b border-white/20 group-hover:border-white transition-colors pb-1">
                   {ctaLabel}
@@ -182,7 +182,7 @@ export function AnnouncementBanner({ data, locale }: AnnouncementBannerProps) {
                   <path d="M4 2L8 6L4 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </motion.span>
-              <span className="text-xs font-bold uppercase tracking-widest text-white/70 group-hover:text-white transition-colors">
+              <span className="text-xs font-medium uppercase tracking-widest text-white/70 group-hover:text-white transition-colors">
                 {accordionLabel}
               </span>
             </button>
@@ -225,7 +225,7 @@ export function AnnouncementBanner({ data, locale }: AnnouncementBannerProps) {
                             >
                               <div className="h-[1px] w-full bg-white/10" />
                               <div className="flex flex-col gap-4 flex-1">
-                                <h4 className="text-base font-bold text-white uppercase tracking-wider leading-tight">
+                                <h4 className="text-base font-medium text-white uppercase tracking-wider leading-tight">
                                   {title}
                                 </h4>
                                 <p className="text-sm text-white/60 leading-relaxed font-light">
@@ -237,7 +237,7 @@ export function AnnouncementBanner({ data, locale }: AnnouncementBannerProps) {
                                 <a 
                                   href={card.url || '#'} 
                                   target={card.url?.startsWith('http') ? '_blank' : '_self'}
-                                  className="group flex items-center gap-4 text-xs font-bold uppercase tracking-widest text-white"
+                                  className="group flex items-center gap-4 text-xs font-medium uppercase tracking-widest text-white"
                                 >
                                   <span className="border-b border-white/10 group-hover:border-white transition-colors pb-1">
                                     {btn || 'Explore'}
@@ -245,7 +245,7 @@ export function AnnouncementBanner({ data, locale }: AnnouncementBannerProps) {
                                   <div className="w-6 h-[1px] bg-white/10 group-hover:w-10 group-hover:bg-white transition-all duration-300" />
                                 </a>
                               ) : (
-                                <div className="text-xs font-bold uppercase tracking-widest text-white/70 italic">
+                                <div className="text-xs font-medium uppercase tracking-widest text-white/70 italic">
                                   {btn || 'Coming Soon'}
                                 </div>
                               )}

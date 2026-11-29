@@ -264,7 +264,7 @@ export default async function ExhibitionPage({ params }: Props) {
                                                                     <div className="space-y-1">
                                                                         {portraitCaption && <p className="text-xs text-charcoal/70 leading-tight italic">{portraitCaption}</p>}
                                                                         {portraitCredit && (
-                                                                            <p className="text-xs uppercase tracking-widest text-charcoal/70 font-bold">
+                                                                            <p className="text-xs uppercase tracking-widest text-charcoal/70 font-medium">
                                                                                 Image credit: {(portraitCreditSlug && portraitCreditHasProfile) ? (
                                                                                     <Link 
                                                                                         href={`/${locale}/about/team#${portraitCreditSlug}`}
@@ -296,7 +296,7 @@ export default async function ExhibitionPage({ params }: Props) {
                                                             <div className="flex flex-col gap-2">
                                                                 <Link 
                                                                     href={`/${locale}/artists/${artist.slug}`}
-                                                                    className="text-xs items-center gap-2 font-bold uppercase tracking-widest text-charcoal inline-flex hover:text-ochre transition-colors group"
+                                                                    className="text-xs items-center gap-2 font-medium uppercase tracking-widest text-charcoal inline-flex hover:text-ochre transition-colors group"
                                                                 >
                                                                     View Artist Profile <span className="transition-transform group-hover:translate-x-1">→</span>
                                                                 </Link>
@@ -350,7 +350,7 @@ export default async function ExhibitionPage({ params }: Props) {
                             <h1 className="detail-title text-charcoal">
                                 {title || 'Untitled'}
                             </h1>
-                            <p className="text-sm md:text-base font-bold tracking-tight text-charcoal/80">
+                            <p className="text-sm md:text-base font-medium tracking-tight text-charcoal/80">
                                 {formatExhibitionDate(exhibition.startDate, exhibition.endDate, locale)}
                             </p>
                         </header>
@@ -389,7 +389,7 @@ export default async function ExhibitionPage({ params }: Props) {
                 >
                    <header className="max-w-4xl space-y-8">
                         <span className={cn(
-                            "inline-block px-4 py-1 border text-xs font-bold tracking-widest uppercase transition-colors",
+                            "inline-block px-4 py-1 border text-xs font-medium tracking-widest uppercase transition-colors",
                             isDark ? "border-white/20 text-white/60" : "border-charcoal/20 text-charcoal/70"
                         )}>
                             {t.Pages?.exhibitions?.label || 'Exhibition'}
@@ -444,7 +444,7 @@ export default async function ExhibitionPage({ params }: Props) {
                                         {getLocalizedValue(exhibition.enquiryModule.label, locale) || 'Enquire'}
                                     </Link>
                                     {exhibition.bookingUrl && (
-                                        <p className="mt-4 text-xs uppercase tracking-widest text-charcoal/70 font-bold">
+                                        <p className="mt-4 text-xs uppercase tracking-widest text-charcoal/70 font-medium">
                                             Tickets available now
                                         </p>
                                     )}
