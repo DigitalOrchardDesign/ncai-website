@@ -151,32 +151,54 @@ export default async function TextPage({ params }: { params: Params }) {
                     </aside>
                 </div>
             </div>
-            <header className="measure" {...langProps(titleEntry?.locale, locale)}>
-                {typeLabel && (
-                    <Link
-                        href={{ pathname: '/texts', query: { type: text.textType } }}
-                        className="xl:hidden text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
-                    >
-                        {typeLabel}
-                    </Link>
-                )}
-                <h1 className="detail-title mt-6 text-charcoal">
-                    {titleEntry?.value}
-                </h1>
-                {standfirst && (
-                    <p className="mt-6 text-xl md:text-2xl font-light leading-snug text-umber">{standfirst}</p>
-                )}
-                <div className="xl:hidden mt-8 pt-6 border-t border-charcoal/15">{meta}</div>
-            </header>
-
-            {showLead && (
-                <TextFigure
-                    image={text.leadImage}
-                    caption={getLocalizedValue<string>(text.leadImage.caption, locale)}
-                    size={text.leadLayout === 'full' ? 'full' : 'wide'}
-                    priority
-                    className="mt-12 md:mt-16"
-                />
+            {showLead ? (
+                <header className="page-container mb-12 md:mb-16" {...langProps(titleEntry?.locale, locale)}>
+                    <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                        <div className="w-full lg:w-1/2">
+                            <TextFigure
+                                image={text.leadImage}
+                                caption={getLocalizedValue<string>(text.leadImage.caption, locale)}
+                                size="cell"
+                                priority
+                            />
+                        </div>
+                        <div className="flex-1 space-y-6">
+                            {typeLabel && (
+                                <Link
+                                    href={{ pathname: '/texts', query: { type: text.textType } }}
+                                    className="text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
+                                >
+                                    {typeLabel}
+                                </Link>
+                            )}
+                            <h1 className="detail-title text-charcoal">
+                                {titleEntry?.value}
+                            </h1>
+                            {standfirst && (
+                                <p className="text-xl md:text-2xl font-light leading-snug text-umber">{standfirst}</p>
+                            )}
+                            <div className="xl:hidden mt-8 pt-6 border-t border-charcoal/15">{meta}</div>
+                        </div>
+                    </div>
+                </header>
+            ) : (
+                <header className="measure" {...langProps(titleEntry?.locale, locale)}>
+                    {typeLabel && (
+                        <Link
+                            href={{ pathname: '/texts', query: { type: text.textType } }}
+                            className="xl:hidden text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
+                        >
+                            {typeLabel}
+                        </Link>
+                    )}
+                    <h1 className="detail-title mt-6 text-charcoal">
+                        {titleEntry?.value}
+                    </h1>
+                    {standfirst && (
+                        <p className="mt-6 text-xl md:text-2xl font-light leading-snug text-umber">{standfirst}</p>
+                    )}
+                    <div className="xl:hidden mt-8 pt-6 border-t border-charcoal/15">{meta}</div>
+                </header>
             )}
 
             <div className="mt-12 md:mt-16" {...langProps(bodyEntry?.locale, locale)}>
