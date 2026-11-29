@@ -27,7 +27,7 @@ export function MuseumCard({ data, className, aspectRatio = "aspect-square", pri
 
     const text = (
         <>
-            <div className="flex justify-between items-start gap-4 text-xs font-medium">
+            <div className="flex justify-between items-start gap-4 text-2xl font-medium leading-none">
                 <span>{label}</span>
                 {date && <span>{date}</span>}
             </div>

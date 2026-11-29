@@ -150,7 +150,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
 
                         <div className="space-y-10">
                             <div className="flex items-center gap-4">
-                                <h3 className="text-xs font-bold uppercase tracking-widest text-charcoal/70">
+                                <h3 className="text-xs font-bold uppercase tracking-widest text-charcoal/70 leading-none">
                                     {t('normalOpeningHours')}
                                 </h3>
                                 <div className="h-px flex-1 bg-black/5" />
@@ -175,7 +175,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                                     {/* Primary Hours Card */}
                                     <div className="p-10 bg-[#FDFBF7] border border-black/5 rounded-sm space-y-8 shadow-sm">
                                         <div className="flex justify-between items-end border-b border-black/5 pb-4">
-                                            <h4 className="text-xs font-medium uppercase tracking-widest text-charcoal/70">Galleries</h4>
+                                            <h4 className="text-xs font-bold uppercase tracking-widest text-charcoal/70 leading-none">Galleries</h4>
                                             <span className="text-xs uppercase tracking-widest text-amber-600 font-medium">Today</span>
                                         </div>
                                         <div className="space-y-4">
@@ -210,7 +210,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                                     <div className="p-10 bg-[#1A1A1A] text-white rounded-sm space-y-8 flex flex-col justify-between shadow-xl relative overflow-hidden group">
                                         <div className="absolute bottom-0 right-0 w-48 h-48 bg-white/5 rounded-full translate-y-1/2 translate-x-1/2 blur-3xl group-hover:bg-white/10 transition-all duration-1000" />
                                         <div className="space-y-6 relative z-10">
-                                            <h4 className="text-xs font-medium uppercase tracking-widest text-white/70 border-b border-white/10 pb-4">NCAI Library</h4>
+                                            <h4 className="text-xs font-bold uppercase tracking-widest text-white/70 border-b border-white/10 pb-4 leading-none">NCAI Library</h4>
                                             <div className="space-y-4">
                                                 <p className="text-lg font-light leading-relaxed text-white/70">
                                                     Accessible to student and researchers by scheduled appointment.
@@ -222,7 +222,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                                             </div>
                                         </div>
                                         <div className="pt-8 border-t border-white/10 relative z-10">
-                                            <p className="text-xs uppercase tracking-widest text-amber-500 font-medium mb-2">Admission</p>
+                                            <p className="text-xs uppercase tracking-widest text-amber-500 font-bold mb-2 leading-none">Admission</p>
                                             <p className="text-3xl font-normal tracking-tighter leading-none">Free entrance for everyone</p>
                                         </div>
                                     </div>
@@ -293,7 +293,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
                                                     <Icon className="w-7 h-7" strokeWidth={1} />
                                                 </div>
                                                 <div className="space-y-1">
-                                                    <h3 className="text-xs font-bold uppercase tracking-widest text-charcoal/70 group-hover:text-charcoal transition-colors">
+                                                    <h3 className="text-xs font-bold uppercase tracking-widest text-charcoal/70 group-hover:text-charcoal transition-colors leading-none">
                                                         {methodValue}
                                                     </h3>
                                                     <div className="h-px w-8 bg-black/10 group-hover:w-16 transition-all duration-700" />
@@ -317,7 +317,7 @@ export default async function VisitPage({ params }: { params: Promise<{ locale: 
 
                         <div className="pt-20 border-t border-black/5 grid md:grid-cols-[1.5fr_1fr] gap-12 items-end">
                             <div className="space-y-8">
-                                <h3 className="text-xs font-bold uppercase tracking-widest text-charcoal/70">Registry</h3>
+                                <h3 className="text-xs font-bold uppercase tracking-widest text-charcoal/70 leading-none">Registry</h3>
                                 <div className="space-y-4">
                                     <p className="text-3xl font-normal tracking-tight text-charcoal leading-none">{contactInfo?.name || 'NCAI'}</p>
                                     <p className="text-xl text-umber/80 leading-snug font-serif italic max-w-sm">
