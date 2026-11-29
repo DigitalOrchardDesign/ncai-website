@@ -1,5 +1,6 @@
 import { defineArrayMember, defineField, defineType } from 'sanity'
 import { DocumentTextIcon } from '@sanity/icons'
+import { reviewStatusField } from './fields/reviewStatus'
 import { SlugLinkField } from './components/SlugLinkField'
 import { TEXT_TYPES, TEXT_TYPE_LABELS, type TextType } from '../../src/lib/texts'
 
@@ -24,6 +25,7 @@ export const textPiece = defineType({
         { name: 'links', title: 'Links' },
     ],
     fields: [
+        reviewStatusField,
         defineField({
             name: 'title',
             title: 'Title',

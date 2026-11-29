@@ -1,4 +1,5 @@
 import { defineField, defineType } from 'sanity'
+import { reviewStatusField } from './fields/reviewStatus'
 import { SlugLinkField } from './components/SlugLinkField'
 
 export const collectionItem = defineType({
@@ -6,6 +7,7 @@ export const collectionItem = defineType({
     title: 'Collection Item',
     type: 'document',
     fields: [
+        reviewStatusField,
         defineField({
             name: 'title',
             title: 'Title',

@@ -1,4 +1,5 @@
 import { defineField, defineType } from 'sanity'
+import { reviewStatusField } from './fields/reviewStatus'
 
 export const exhibition = defineType({
     name: 'exhibition',
@@ -11,6 +12,7 @@ export const exhibition = defineType({
         { name: 'related', title: 'Related Content' },
     ],
     fields: [
+        reviewStatusField,
         defineField({
             name: 'title',
             title: 'Exhibition Title',

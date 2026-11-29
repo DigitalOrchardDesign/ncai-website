@@ -1,10 +1,12 @@
 import { defineField, defineType } from 'sanity'
+import { reviewStatusField } from './fields/reviewStatus'
 
 export const visitPage = defineType({
     name: 'visitPage',
     title: 'Visit Page',
     type: 'document',
     fields: [
+        reviewStatusField,
         defineField({
             name: 'title',
             title: 'Page Title',

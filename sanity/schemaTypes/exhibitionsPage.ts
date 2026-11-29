@@ -1,5 +1,6 @@
 import { defineField, defineType } from 'sanity'
 import { ThListIcon } from '@sanity/icons'
+import { reviewStatusField } from './fields/reviewStatus'
 
 export const exhibitionsPage = defineType({
     name: 'exhibitionsPage',
@@ -7,6 +8,7 @@ export const exhibitionsPage = defineType({
     type: 'document',
     icon: ThListIcon,
     fields: [
+        reviewStatusField,
         defineField({
             name: 'title',
             title: 'Page Title (SEO)',

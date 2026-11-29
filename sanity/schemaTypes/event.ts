@@ -1,5 +1,6 @@
 import { defineField, defineType } from 'sanity'
 import { CalendarIcon } from '@sanity/icons'
+import { reviewStatusField } from './fields/reviewStatus'
 import { SlugLinkField } from './components/SlugLinkField'
 
 export const event = defineType({
@@ -14,6 +15,7 @@ export const event = defineType({
         { name: 'related', title: 'Related Info' },
     ],
     fields: [
+        reviewStatusField,
         defineField({
             name: 'title',
             title: 'Title',

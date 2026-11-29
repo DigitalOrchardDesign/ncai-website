@@ -1,5 +1,6 @@
 import { defineField, defineType } from 'sanity'
 import { BookIcon } from '@sanity/icons'
+import { reviewStatusField } from './fields/reviewStatus'
 
 export const educationPage = defineType({
     name: 'educationPage',
@@ -7,6 +8,7 @@ export const educationPage = defineType({
     type: 'document',
     icon: BookIcon,
     fields: [
+        reviewStatusField,
         defineField({
             name: 'title',
             title: 'Page Title',

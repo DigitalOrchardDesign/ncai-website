@@ -1,5 +1,6 @@
 import { defineField, defineType } from 'sanity'
 import { EyeOpenIcon } from '@sanity/icons'
+import { reviewStatusField } from './fields/reviewStatus'
 
 export const accessibilityPage = defineType({
     name: 'accessibilityPage',
@@ -7,6 +8,7 @@ export const accessibilityPage = defineType({
     type: 'document',
     icon: EyeOpenIcon,
     fields: [
+        reviewStatusField,
         defineField({
             name: 'title',
             title: 'Page Title',
