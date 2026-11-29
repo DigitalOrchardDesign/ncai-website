@@ -57,6 +57,10 @@ get-shit-done-for-antigravity/
 # Logs and Temp
 lint_output.txt
 *.log
+
+# Local caches and backups (not source)
+.memsearch/
+backups/
 .next/
 dist/
 build/
