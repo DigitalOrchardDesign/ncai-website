@@ -135,22 +135,6 @@ export default async function TextPage({ params }: { params: Params }) {
         <article className="pt-36 md:pt-48 pb-24">
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
             <div className="relative">
-            {/* Desktop: metadata scrolls alongside the article (e-flux style) */}
-            <div className="hidden xl:block absolute inset-y-0 start-0 w-full pointer-events-none" aria-hidden="false">
-                <div className="page-container h-full">
-                    <aside className="sticky top-32 w-56 pointer-events-auto space-y-4">
-                        {typeLabel && (
-                            <Link
-                                href={{ pathname: '/texts', query: { type: text.textType } }}
-                                className="block text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
-                            >
-                                {typeLabel}
-                            </Link>
-                        )}
-                        {meta}
-                    </aside>
-                </div>
-            </div>
             {showLead ? (
                 <header className="page-container mb-12 md:mb-16" {...langProps(titleEntry?.locale, locale)}>
                     <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
@@ -166,7 +150,7 @@ export default async function TextPage({ params }: { params: Params }) {
                             {typeLabel && (
                                 <Link
                                     href={{ pathname: '/texts', query: { type: text.textType } }}
-                                    className="text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
+                                    className="xl:hidden text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
                                 >
                                     {typeLabel}
                                 </Link>
@@ -201,8 +185,26 @@ export default async function TextPage({ params }: { params: Params }) {
                 </header>
             )}
 
-            <div className="mt-12 md:mt-16" {...langProps(bodyEntry?.locale, locale)}>
-                <TextBody value={body} />
+            <div className="relative mt-12 md:mt-16">
+                {/* Desktop: metadata scrolls alongside the article body (e-flux style) */}
+                <div className="hidden xl:block absolute inset-y-0 start-0 w-full pointer-events-none" aria-hidden="false">
+                    <div className="page-container h-full">
+                        <aside className="sticky top-32 w-56 pointer-events-auto space-y-4">
+                            {typeLabel && (
+                                <Link
+                                    href={{ pathname: '/texts', query: { type: text.textType } }}
+                                    className="block text-xs font-medium text-ochre-dark hover:text-charcoal transition-colors"
+                                >
+                                    {typeLabel}
+                                </Link>
+                            )}
+                            {meta}
+                        </aside>
+                    </div>
+                </div>
+                <div {...langProps(bodyEntry?.locale, locale)}>
+                    <TextBody value={body} />
+                </div>
             </div>
             </div>
 
